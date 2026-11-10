@@ -1,0 +1,991 @@
+
+/* ==========================================
+   ESSÊNCIA VITAL — ESTILOS GERAIS
+   ========================================== */
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #203529;
+  background: #faf8f1;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 4vw, 3.9rem);
+  margin: 14px 0 18px;
+}
+
+h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.4rem);
+  margin: 12px 0;
+}
+
+h3 {
+  font-size: 1.24rem;
+  margin: 12px 0;
+}
+
+p {
+  line-height: 1.75;
+  color: #64716a;
+}
+
+/* ==========================================
+   CONTAINER
+   ========================================== */
+
+.container {
+  width: min(1160px, calc(100% - 44px));
+  margin: auto;
+}
+
+/* ==========================================
+   CABEÇALHO E NAVEGAÇÃO
+   ========================================== */
+
+.top {
+  background: #1e3929;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 1px 8px #0d211b15;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+}
+
+.brandicon,
+.symbol {
+  display: grid;
+  place-items: center;
+  background: #dfece0;
+  color: #446d50;
+  border-radius: 13px;
+  width: 44px;
+  height: 44px;
+}
+
+.brandicon {
+  border-radius: 50%;
+  background: #43684b;
+  color: #fff;
+}
+
+.brand strong {
+  font: 700 19px Georgia, serif;
+  display: block;
+}
+
+.brand small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1.65px;
+  font-weight: 700;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.links > a {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0.88;
+}
+
+.links > a.active {
+  opacity: 1;
+  border-bottom: 2px solid #d7bd88;
+  padding-bottom: 6px;
+}
+
+.outline {
+  border: 1px solid #a9c0ad;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  padding: 10px 17px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.small {
+  font-size: 12px;
+}
+
+.menuBtn {
+  display: none;
+  color: white;
+  background: none;
+  border: 0;
+}
+
+/* ==========================================
+   BANNER PRINCIPAL — IMAGEM PERSONALIZADA
+   ========================================== */
+
+.hero {
+  margin: 30px 0 24px;
+  border-radius: 19px;
+  min-height: 470px;
+  overflow: hidden;
+
+  /* Verde escuro à esquerda e imagem à direita */
+  background-image:
+    linear-gradient(
+      90deg,
+      #152b20 0%,
+      rgba(21, 43, 32, 0.98) 25%,
+      rgba(27, 51, 36, 0.90) 42%,
+      rgba(27, 51, 36, 0.45) 65%,
+      rgba(27, 51, 36, 0.05) 100%
+    ),
+    url('/imagem-banner.jpg');
+
+  background-size: cover;
+  background-position: center, center;
+  background-repeat: no-repeat;
+}
+
+.heroShade {
+  padding: 90px 60px;
+  color: white;
+  max-width: 650px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero p {
+  color: #f1f5ee;
+  font-size: 16px;
+  max-width: 490px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #e3d2ac;
+}
+
+.eyebrow.dark {
+  color: #50765a;
+}
+
+/* ==========================================
+   BOTÕES
+   ========================================== */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 0.15s, filter 0.15s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.gold {
+  background: #c7a16a;
+  color: #1b3023;
+}
+
+.ghost {
+  background: #ffffff15;
+  border: 1px solid #ffffffa0;
+  color: white;
+}
+
+.primary {
+  background: #244a34;
+  color: white;
+}
+
+.light {
+  background: #e8f0e8;
+  color: #244a34;
+}
+
+.full {
+  width: 100%;
+}
+
+/* ==========================================
+   AVISO INFORMATIVO
+   ========================================== */
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fff2c4;
+  border: 1px solid #e8ca69;
+  border-radius: 10px;
+  padding: 17px 19px;
+  color: #6c561f;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 22px 0;
+}
+
+.notice svg {
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   CARDS DA PÁGINA INICIAL
+   ========================================== */
+
+.homecards,
+.articlegrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.homecards {
+  padding: 28px 0 60px;
+}
+
+.feature,
+.article,
+.panel {
+  background: #fffefa;
+  border: 1px solid #c4d9c9;
+  border-radius: 14px;
+  box-shadow: 0 9px 22px #1633230c;
+}
+
+.feature {
+  padding: 27px;
+  transition: transform 0.2s;
+}
+
+.feature:hover,
+.article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px #16332318;
+}
+
+.feature p {
+  font-size: 13px;
+  min-height: 62px;
+}
+
+.more {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+  color: #29533a;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+/* ==========================================
+   SEÇÕES INFORMATIVAS
+   ========================================== */
+
+.pale {
+  background: #edf5ee;
+  border-top: 1px solid #d0e0d3;
+  padding: 60px 0;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.quote {
+  font: italic 26px/1.5 Georgia, serif;
+  color: #2a4d36;
+  padding: 35px;
+  border-left: 3px solid #b89b65;
+}
+
+.quote span {
+  display: block;
+  font: 12px 'DM Sans', sans-serif;
+  margin-top: 20px;
+  color: #687a6d;
+}
+
+.sectionhero {
+  background: #1e3929;
+  color: white;
+  padding: 68px 0;
+}
+
+.sectionhero p {
+  color: #e1ebe1;
+  max-width: 680px;
+  font-size: 16px;
+}
+
+.sectionhero .notice {
+  max-width: 700px;
+}
+
+.pad {
+  padding: 65px 0;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.sectionHeading p {
+  margin: 0;
+}
+
+/* ==========================================
+   PESQUISA
+   ========================================== */
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid #cbdccf;
+  padding: 10px 13px;
+  border-radius: 9px;
+  min-width: 240px;
+}
+
+.search input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+}
+
+/* ==========================================
+   ARTIGOS E CONTEÚDOS
+   ========================================== */
+
+.articlegrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.article {
+  padding: 27px;
+  text-align: left;
+  color: inherit;
+  transition: 0.2s;
+}
+
+.article p {
+  font-size: 14px;
+}
+
+.articleImg {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.editorLink {
+  margin-top: 24px;
+}
+
+.editorLink a {
+  color: #255d39;
+  font-weight: 700;
+}
+
+/* ==========================================
+   JANELAS MODAIS
+   ========================================== */
+
+.modalBack {
+  position: fixed;
+  inset: 0;
+  background: #0a1913b8;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.modal {
+  position: relative;
+  max-height: 90vh;
+  overflow: auto;
+  width: min(690px, 100%);
+  background: #fffefa;
+  border-radius: 16px;
+  padding: 38px;
+  box-shadow: 0 22px 80px #0005;
+}
+
+.modal .close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: 0;
+  background: #edf4ed;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.modalImg {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.modal .lead {
+  font-weight: 600;
+  color: #385744;
+}
+
+.bodyText {
+  white-space: pre-wrap;
+  line-height: 1.85;
+  color: #455c4b;
+}
+
+/* ==========================================
+   LOGIN E CADASTRO
+   ========================================== */
+
+.authWrap {
+  width: min(460px, calc(100% - 35px));
+  margin: 90px auto 130px;
+}
+
+.authIntro {
+  text-align: center;
+}
+
+.authIntro .symbol {
+  margin: auto;
+}
+
+.authIntro h2 {
+  margin-bottom: 4px;
+}
+
+.panel {
+  padding: 28px;
+}
+
+.authForm {
+  display: grid;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.panel label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #385440;
+  margin: 15px 0;
+}
+
+.panel input:not([type=checkbox]):not([type=file]),
+.panel textarea,
+.panel select {
+  width: 100%;
+  border: 1px solid #cad8cb;
+  border-radius: 8px;
+  padding: 12px 13px;
+  background: white;
+  outline-color: #517a58;
+  color: #253f2e;
+}
+
+.panel textarea {
+  resize: vertical;
+}
+
+.textbtn {
+  background: none;
+  border: 0;
+  color: #315c40;
+  font-size: 13px;
+  text-align: center;
+}
+
+.feedback {
+  font-size: 13px;
+  background: #edf5ed;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.centered {
+  text-align: center;
+  min-height: 450px;
+}
+
+.centered .symbol {
+  margin: auto;
+}
+
+/* ==========================================
+   TESTAMENTO VITAL
+   ========================================== */
+
+.willgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(290px, 1fr);
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.panelHeading {
+  display: flex;
+  gap: 15px;
+  align-items: start;
+}
+
+.panelHeading > svg {
+  color: #416e4c;
+  flex-shrink: 0;
+}
+
+.panelHeading h2,
+.panelHeading h3 {
+  margin: 0;
+}
+
+.panelHeading p {
+  font-size: 12px;
+  margin: 5px 0 12px;
+}
+
+.formgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.side {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+
+/* ==========================================
+   ANEXOS E ARQUIVOS
+   ========================================== */
+
+.uploadArea {
+  border: 2px dashed #adcbb5;
+  border-radius: 10px;
+  padding: 25px 12px;
+  align-items: center;
+  cursor: pointer;
+  text-align: center;
+  background: #f3f8f3;
+}
+
+.uploadArea svg {
+  color: #477553;
+}
+
+.uploadArea span {
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.uploadArea input {
+  max-width: 100%;
+  font-size: 11px;
+}
+
+.fileRow,
+.manageRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e3eae3;
+}
+
+.fileRow span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.fileRow button,
+.manageRow button {
+  background: #edf4ed;
+  border: 0;
+  border-radius: 7px;
+  padding: 8px;
+  color: #355b40;
+}
+
+.tips {
+  background: #eff6ee;
+}
+
+.tips > svg {
+  color: #4b7756;
+}
+
+.tips p {
+  font-size: 12px;
+}
+
+/* ==========================================
+   PAINEL ADMINISTRATIVO
+   ========================================== */
+
+.editorGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.editorGrid .check {
+  flex-direction: row;
+  align-items: center;
+}
+
+.preview {
+  max-height: 150px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.manageRow div {
+  flex: 1;
+}
+
+.manageRow strong,
+.manageRow small {
+  display: block;
+}
+
+.manageRow small {
+  font-size: 11px;
+  color: #6e7f73;
+  margin-top: 5px;
+}
+
+/* ==========================================
+   RODAPÉ
+   ========================================== */
+
+footer {
+  background: #202b34;
+  color: white;
+  padding: 48px 0;
+}
+
+.footgrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 60px;
+}
+
+.footgrid p {
+  color: #c3cbd0;
+  font-size: 12px;
+}
+
+.footgrid a {
+  display: block;
+  color: #d5dfe0;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.footgrid strong {
+  font-size: 13px;
+}
+
+.footbrand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 700 18px Georgia, serif;
+}
+
+/* ==========================================
+   RESPONSIVIDADE — TABLETS
+   ========================================== */
+
+@media (max-width: 950px) {
+
+  .menuBtn {
+    display: block;
+  }
+
+  .links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: #1e3929;
+    padding: 25px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    box-shadow: 0 12px 20px #0003;
+  }
+
+  .links.open {
+    display: flex;
+  }
+
+  .links > a {
+    font-size: 14px;
+  }
+
+  .heroShade {
+    padding: 65px 40px;
+  }
+
+  .homecards {
+    gap: 12px;
+  }
+
+  .feature {
+    padding: 20px;
+  }
+}
+
+/* ==========================================
+   RESPONSIVIDADE — CELULARES
+   ========================================== */
+
+@media (max-width: 700px) {
+
+  .container {
+    width: min(100% - 30px, 1160px);
+  }
+
+  .nav {
+    min-height: 68px;
+  }
+
+  .links {
+    top: 68px;
+  }
+
+  .brand strong {
+    font-size: 17px;
+  }
+
+  .brand small {
+    font-size: 6px;
+    letter-spacing: 1.1px;
+  }
+
+  .hero {
+    min-height: 450px;
+    margin-top: 18px;
+    background-position: center, 65% center;
+  }
+
+  .heroShade {
+    padding: 60px 25px;
+    background: rgba(22, 44, 32, 0.35);
+    min-height: 450px;
+  }
+
+  .hero h1 {
+    font-size: 2.55rem;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .homecards,
+  .articlegrid,
+  .two,
+  .willgrid,
+  .editorGrid,
+  .footgrid {
+    grid-template-columns: 1fr;
+  }
+
+  .homecards {
+    padding-bottom: 35px;
+  }
+
+  .feature p {
+    min-height: auto;
+  }
+
+  .pale {
+    padding: 35px 0;
+  }
+
+  .sectionhero {
+    padding: 45px 0;
+  }
+
+  .pad {
+    padding: 40px 0;
+  }
+
+  .sectionHeading {
+    display: block;
+  }
+
+  .search {
+    margin-top: 20px;
+  }
+
+  .formgrid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+
+  .modal {
+    padding: 28px 20px;
+  }
+
+  .footgrid {
+    gap: 20px;
+  }
+
+  .authWrap {
+    margin: 50px auto 90px;
+  }
+
+  .quote {
+    padding: 20px;
+    font-size: 22px;
+  }
+}
+
+/* ==========================================
+   VISIBILIDADE DE SENHA
+   ========================================== */
+
+.passwordField {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.passwordField input {
+  width: 100%;
+  padding-right: 52px;
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border: 0;
+  background: transparent;
+  color: #365d45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.passwordToggle:hover {
+  background: #e9f1ea;
+}
+
+.passwordToggle:focus-visible {
+  outline: 2px solid #315d41;
+  outline-offset: 2px;
+}

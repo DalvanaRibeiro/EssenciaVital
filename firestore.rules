@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signedIn() { return request.auth != null; }
+  // Substitua EDITOR_UID_AQUI pelo UID real do editor (também no storage.rules).
+  function editor() { return signedIn() && request.auth.uid == 'EDITOR_UID_AQUI'; }
+  match /articles/{id} {
+   allow read: if resource.data.published == true || editor();
+   allow create, update: if editor() && request.resource.data.section in ['cuidados', 'procedimentos', 'diretivas'] && request.resource.data.title is string && request.resource.data.title.size() <= 180 && request.resource.data.body is string && request.resource.data.body.size() <= 50000 && request.resource.data.published is bool;
+   allow delete: if editor();
+  }
+  match /wills/{uid} {
+   allow read, delete: if signedIn() && request.auth.uid == uid;
+   allow create, update: if signedIn() && request.auth.uid == uid && request.resource.data.ownerUid == uid;
+  }
+  match /users/{uid}/attachments/{id} {
+   allow read, write: if signedIn() && request.auth.uid == uid;
+  }
+  match /{document=**} { allow read, write: if false; }
+ }
+}

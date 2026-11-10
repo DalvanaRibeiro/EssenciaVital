@@ -1,0 +1,788 @@
+‭ESCOLA SENAC SÃO LEOPOLDO‬
+
+
+
+
+  ‭BRUNA VIEIRA RODRIGUES‬
+  ‭DANIELA DADO DORNELES‬
+   ‭JESSICA SOARES FEIJÓ‬
+    ‭LOIVA CARINA BRAUN‬
+    ‭NATÁLIA DIAS TUBIANA‬
+‭NATANA NUGENTT DOS SANTOS‬
+   ‭SILVIA GRAZIELA LOPES‬
+
+
+
+
+      ‭ESSENCIA VITAL‬
+
+
+        ‭São Leopoldo‬
+            ‭2026‬
+   ‭Trabalho apresentado como requisito avaliativo da Unidade Curricular Projeto‬
+‭Integrador III do Curso Técnico em Enfermagem pela Escola SENAC São Leopoldo.‬
+
+
+
+
+                 ‭Orientadora: Prof. Enfª Gabriela Debastiani Fleck‬
+
+
+
+
+                                  ‭Aprovado por:‬
+
+
+
+
+                   ‭____________________________________‬
+                       ‭Prof. Enfº Gabriela Debastiani Fleck‬
+                                   ‭São Leopoldo‬
+                                       ‭2026‬
+                                                     ‭SUMÁRIO‬
+
+‭1 INTRODUÇÃO ..................................................................................................... 4‬
+‭2 OBJETIVOS ......................................................................................................... 4‬
+‭ 2.1 OBJETIVO GERAL........................................................................................ 5‬
+‭ 2.2 OBJETIVOS ESPECÍFICOS ..........................................................................5‬
+‭ 2.3 JUSTIFICATIVA ............................................................................................. 5‬
+‭3 METODOLOGIA ……………................................................................................. 5‬
+‭4 FUNDAMENTAÇÃO TEÓRICA …........................................................................ 15‬
+‭5 CONSIDERAÇÕES FINAIS ................................................................................. 19‬
+‭6‬ ‭ANEXO‬ ‭A‬ ‭–‬ ‭PASSO‬ ‭A‬ ‭PASSO‬ ‭DO‬ ‭APLICATIVO‬ ‭TESTAMENTO‬ ‭VITAL‬
+‭DIGITAL…………………………………………………………………………………….20‬
+‭7 REFERENCIA BIBLIOGRAFICA ......................................................................... 21‬
+‭1 INTRODUÇÃO‬
+
+
+        ‭O‬‭avanço‬‭das‬‭tecnologias‬‭digitais‬‭e‬‭das‬‭práticas‬‭médicas‬‭tem‬‭proporcionado‬
+‭transformações‬ ‭importantes‬ ‭na‬ ‭forma‬ ‭como‬ ‭se‬ ‭pensa‬ ‭e‬ ‭se‬ ‭pratica‬ ‭o‬ ‭cuidado‬ ‭em‬
+‭saúde.‬ ‭Entre‬ ‭as‬ ‭inovações‬ ‭éticas‬ ‭e‬ ‭jurídicas‬ ‭que‬ ‭emergiram‬‭neste‬‭contexto‬‭está‬‭o‬
+‭Testamento‬ ‭Vital,‬ ‭também‬ ‭conhecido‬ ‭como‬ ‭Diretiva‬ ‭Antecipada‬ ‭de‬‭Vontade‬‭(DAV),‬
+‭um‬ ‭documento‬ ‭que‬ ‭expressa‬ ‭os‬ ‭desejos‬ ‭do‬ ‭paciente‬ ‭sobre‬ ‭o‬‭tipo‬‭de‬‭tratamento‬‭e‬
+‭cuidados‬ ‭que‬ ‭deseja‬ ‭(ou‬ ‭não)‬ ‭receber‬ ‭quando‬ ‭não‬ ‭estiver‬ ‭em‬ ‭condições‬ ‭de‬
+‭manifestar sua vontade.‬
+        ‭No‬ ‭Brasil,‬ ‭o‬ ‭conhecimento‬‭sobre‬‭o‬‭Testamento‬‭Vital‬‭ainda‬‭é‬‭limitado.‬‭Muitos‬
+‭profissionais‬ ‭da‬ ‭saúde‬ ‭desconhecem‬ ‭ou‬ ‭não‬ ‭o‬ ‭validam‬ ‭legalmente,‬ ‭enquanto‬ ‭a‬
+‭população‬ ‭em‬ ‭geral‬ ‭têm‬ ‭pouco‬ ‭acesso‬ ‭à‬ ‭informação‬ ‭e‬ ‭orientação‬ ‭adequada‬ ‭para‬
+‭formalizá-lo.‬ ‭Isso‬ ‭resulta,‬ ‭muitas‬ ‭vezes,‬ ‭em‬ ‭decisões‬ ‭médicas‬ ‭tomadas‬ ‭sem‬
+‭considerar a autonomia e os valores pessoais do paciente.‬
+        ‭Recentemente,‬ ‭no‬ ‭Brasil,‬ ‭foi‬ ‭aprovado‬ ‭o‬ ‭Estatuto‬ ‭dos‬ ‭Direitos‬ ‭do‬ ‭Paciente,‬
+‭trazendo‬ ‭nele‬ ‭a‬ ‭possibilidade‬ ‭da‬ ‭realização‬ ‭da‬ ‭DAV,‬ ‭conceituando-a‬ ‭como:‬
+‭“declaração‬ ‭de‬ ‭vontade‬ ‭escrita‬ ‭sobre‬ ‭os‬ ‭cuidados,‬ ‭os‬ ‭procedimentos‬ ‭e‬ ‭os‬
+‭tratamentos‬‭que‬‭o‬‭paciente‬‭aceita‬‭ou‬‭recusa,‬‭a‬‭qual‬‭deve‬‭ser‬‭respeitada‬‭quando‬‭ele‬
+‭não puder expressar livre e autonomamente a sua vontade‬‭”‬‭(BRASIL, 2026).‬
+        ‭A‬ ‭proposta‬ ‭deste‬ ‭trabalho‬ ‭é‬ ‭desenvolver‬ ‭e‬ ‭apresentar‬ ‭um‬ ‭modelo‬ ‭de‬
+‭plataforma‬ ‭digital‬ ‭que‬ ‭possibilite‬ ‭o‬ ‭registro,‬ ‭armazenamento‬ ‭e‬ ‭acesso‬ ‭seguro‬ ‭ao‬
+‭Testamento‬ ‭Vital,‬ ‭garantindo‬ ‭que‬ ‭tanto‬ ‭o‬ ‭paciente‬ ‭e‬ ‭família,‬ ‭quanto‬ ‭às‬‭equipes‬‭de‬
+‭saúde‬‭que‬‭possam‬‭exercer‬‭o‬‭direito‬‭à‬‭informação,‬‭à‬‭autonomia‬‭e‬‭à‬‭dignidade,‬‭com‬
+‭facilidade‬ ‭e‬ ‭agilidade‬ ‭em‬ ‭um‬ ‭momento‬ ‭de‬ ‭necessidade.‬ ‭Além‬ ‭da‬ ‭possibilidade‬
+‭educativa‬ ‭da‬ ‭plataforma,‬ ‭onde‬ ‭é‬ ‭possível‬ ‭explicar‬ ‭quais‬ ‭são‬ ‭os‬ ‭procedimentos‬ ‭de‬
+‭final de vida, quais são as possibilidades e o que é permitido por lei.‬
+        ‭Além‬ ‭de‬‭discutir‬‭a‬‭importância‬‭ética‬‭e‬‭legal‬‭do‬‭Testamento‬‭Vital,‬‭este‬‭estudo‬
+‭busca‬ ‭integrar‬ ‭os‬ ‭conceitos‬ ‭de‬ ‭bioética,‬ ‭humanização‬ ‭e‬ ‭segurança‬‭da‬‭informação,‬
+‭reforçando‬ ‭a‬ ‭necessidade‬ ‭de‬ ‭inovação‬ ‭tecnológica‬ ‭no‬ ‭campo‬ ‭da‬ ‭saúde.‬‭A‬‭criação‬
+‭de‬ ‭um‬ ‭ambiente‬ ‭digital‬ ‭que‬ ‭concentre‬ ‭as‬ ‭diretivas‬ ‭antecipadas‬ ‭de‬ ‭vontade‬ ‭é‬ ‭um‬
+‭passo essencial para tornar o cuidado mais ético, empático e centrado no paciente.‬
+‭2 OBJETIVOS‬
+
+‭2.1 OBJETIVO GERAL‬
+
+       ‭Desenvolver‬ ‭uma‬ ‭proposta‬ ‭de‬ ‭plataforma‬‭digital‬‭para‬‭o‬‭registro‬‭e‬‭acesso‬‭do‬
+‭Testamento‬ ‭Vital,‬ ‭assegurando‬ ‭a‬ ‭autonomia‬ ‭do‬ ‭paciente‬ ‭e‬ ‭o‬ ‭respeito‬ ‭às‬ ‭suas‬
+‭decisões no âmbito dos cuidados de saúde.‬
+
+‭2.2 Objetivos específicos‬
+
+           ‭●‬ ‭Compreender‬‭o‬‭conceito‬‭de‬‭testamento‬‭vital‬‭e‬‭sua‬‭importância‬‭ética‬‭e‬
+               ‭legal no contexto da saúde brasileira;‬
+           ‭●‬ ‭Investigar‬ ‭as‬ ‭dificuldades‬ ‭enfrentadas‬ ‭por‬ ‭pacientes‬ ‭e‬ ‭instituições‬ ‭na‬
+               ‭formalização e no acesso ao testamento vital;‬
+           ‭●‬ ‭Propor‬‭uma‬‭estrutura‬‭funcional‬‭para‬‭o‬‭site,‬‭contemplando‬‭usabilidade,‬
+               ‭segurança e confidencialidade dos dados;‬
+           ‭●‬ ‭Integrar‬ ‭princípios‬ ‭da‬ ‭bioética,‬ ‭segurança‬ ‭da‬ ‭informação‬ ‭e‬
+               ‭humanização do cuidado no desenvolvimento da plataforma;‬
+           ‭●‬ ‭apresentar‬ ‭informações‬ ‭educativas‬ ‭e‬ ‭informativas‬ ‭para‬ ‭o‬ ‭paciente‬ ‭e‬
+               ‭familiar que desconhecem o assunto.‬
+
+
+‭2.3 Pergunta problema‬
+
+       ‭Como‬ ‭o‬ ‭uso‬ ‭de‬‭uma‬‭plataforma‬‭digital‬‭pode‬‭facilitar‬‭o‬‭registro,‬‭o‬‭acesso‬‭e‬‭o‬
+‭cumprimento‬ ‭do‬ ‭Testamento‬ ‭Vital,‬ ‭garantindo‬ ‭a‬ ‭autonomia‬ ‭do‬ ‭paciente‬ ‭e‬ ‭a‬
+‭segurança das informações no ambiente hospitalar?‬
+‭3 JUSTIFICATIVA‬
+
+        ‭O‬ ‭avanço‬ ‭das‬ ‭tecnologias‬ ‭em‬ ‭saúde‬ ‭tem‬ ‭possibilitado‬ ‭o‬ ‭prolongamento‬ ‭da‬
+‭vida‬ ‭por‬ ‭meio‬ ‭de‬ ‭intervenções‬ ‭cada‬ ‭vez‬ ‭mais‬ ‭complexas.‬ ‭No‬ ‭entanto,‬ ‭esse‬
+‭progresso‬‭também‬‭suscita‬‭importantes‬‭reflexões‬‭éticas‬‭acerca‬‭da‬‭qualidade‬‭de‬‭vida,‬
+‭da‬ ‭autonomia‬ ‭do‬ ‭paciente‬ ‭e‬ ‭dos‬ ‭limites‬ ‭do‬‭cuidado,‬‭especialmente‬‭no‬‭contexto‬‭de‬
+‭doenças‬ ‭graves‬ ‭e‬ ‭incuráveis.‬ ‭Nesse‬ ‭cenário,‬ ‭as‬ ‭diretivas‬ ‭antecipadas‬ ‭de‬ ‭vontade‬
+‭(DAV)‬ ‭emergem‬ ‭como‬ ‭um‬ ‭instrumento‬ ‭fundamental‬ ‭para‬ ‭assegurar‬ ‭o‬ ‭respeito‬ ‭à‬
+‭dignidade‬ ‭humana‬ ‭e‬ ‭à‬ ‭autonomia‬ ‭dos‬ ‭indivíduos‬ ‭diante‬ ‭de‬ ‭situações‬ ‭em‬ ‭que‬ ‭não‬
+‭possam expressar suas decisões de forma consciente.‬
+        ‭As‬ ‭diretivas‬ ‭antecipadas‬ ‭de‬ ‭vontade‬ ‭consistem‬‭em‬‭documentos‬‭nos‬‭quais‬‭a‬
+‭pessoa,‬ ‭de‬ ‭maneira‬ ‭livre‬ ‭e‬ ‭esclarecida,‬ ‭registra‬ ‭suas‬ ‭preferências‬ ‭quanto‬ ‭aos‬
+‭cuidados‬ ‭e‬ ‭tratamentos‬ ‭que‬ ‭deseja‬ ‭ou‬ ‭não‬ ‭receber‬ ‭em‬ ‭situações‬ ‭futuras‬ ‭de‬
+‭incapacidade‬ ‭decisória.‬ ‭No‬ ‭Brasil,‬ ‭esse‬ ‭tema‬ ‭ainda‬ ‭é‬ ‭pouco‬ ‭difundido‬ ‭entre‬ ‭a‬
+‭população,‬ ‭apesar‬ ‭de‬ ‭seu‬ ‭reconhecimento‬ ‭ético‬ ‭e‬ ‭respaldo‬ ‭por‬ ‭normativas‬
+‭profissionais.‬‭Tal‬‭desconhecimento‬‭contribui‬‭para‬‭a‬‭manutenção‬‭de‬‭práticas‬‭como‬‭a‬
+‭distanásia,‬ ‭caracterizada‬ ‭pelo‬ ‭prolongamento‬‭artificial‬‭da‬‭vida‬‭sem‬‭benefícios‬‭reais‬
+‭ao paciente, frequentemente em desacordo com seus valores e desejos.‬
+        ‭Diante‬ ‭dessa‬ ‭realidade,‬ ‭torna-se‬ ‭necessário‬ ‭investir‬ ‭em‬ ‭estratégias‬
+‭educativas‬‭e‬‭tecnológicas‬‭que‬‭promovam‬‭a‬‭conscientização‬‭sobre‬‭o‬‭tema‬‭e‬‭facilitem‬
+‭o‬‭acesso‬‭à‬‭elaboração‬‭dessas‬‭diretivas.‬‭A‬‭criação‬‭de‬‭um‬‭site‬‭voltado‬‭ao‬‭registro‬‭das‬
+‭diretivas‬ ‭antecipadas‬ ‭de‬ ‭vontade‬ ‭apresenta-se‬ ‭como‬ ‭uma‬ ‭proposta‬ ‭inovadora‬ ‭e‬
+‭relevante,‬ ‭ao‬ ‭utilizar‬ ‭recursos‬ ‭digitais‬ ‭para‬ ‭ampliar‬ ‭o‬ ‭alcance‬ ‭da‬ ‭informação‬ ‭e‬
+‭oferecer‬ ‭uma‬ ‭ferramenta‬ ‭acessível‬ ‭à‬ ‭população.‬ ‭Essa‬ ‭iniciativa‬ ‭dialoga‬ ‭com‬ ‭as‬
+‭transformações‬ ‭contemporâneas‬ ‭na‬ ‭comunicação‬ ‭e‬ ‭no‬ ‭uso‬ ‭das‬ ‭tecnologias‬ ‭da‬
+‭informação‬ ‭em‬ ‭saúde,‬ ‭que‬ ‭vêm‬ ‭sendo‬ ‭cada‬ ‭vez‬‭mais‬‭incorporadas‬‭aos‬‭processos‬
+‭de cuidado e gestão.‬
+        ‭Além‬ ‭disso,‬ ‭o‬ ‭desenvolvimento‬ ‭deste‬ ‭projeto‬ ‭no‬ ‭contexto‬ ‭da‬ ‭formação‬ ‭de‬
+‭estudantes‬ ‭da‬ ‭área‬ ‭da‬ ‭saúde,‬ ‭especialmente‬ ‭do‬ ‭curso‬ ‭técnico‬ ‭em‬ ‭enfermagem,‬
+‭contribui‬ ‭significativamente‬ ‭para‬ ‭a‬ ‭construção‬ ‭de‬ ‭competências‬ ‭relacionadas‬ ‭à‬
+‭humanização‬ ‭do‬ ‭cuidado,‬ ‭à‬ ‭ética‬ ‭profissional‬ ‭e‬ ‭à‬ ‭comunicação‬ ‭em‬ ‭situações‬
+‭delicadas,‬ ‭como‬ ‭o‬ ‭processo‬ ‭de‬‭terminalidade.‬‭Ao‬‭se‬‭envolverem‬‭na‬‭elaboração‬‭do‬
+‭site,‬ ‭os‬ ‭alunos‬ ‭são‬ ‭incentivados‬ ‭a‬ ‭refletir‬ ‭criticamente‬ ‭sobre‬ ‭o‬ ‭papel‬ ‭dos‬
+‭profissionais‬ ‭de‬ ‭saúde‬ ‭na‬ ‭defesa‬ ‭da‬ ‭autonomia‬ ‭do‬ ‭paciente,‬ ‭bem‬ ‭como‬ ‭sobre‬ ‭a‬
+‭importância do cuidado centrado na pessoa.‬
+        ‭Outro‬ ‭aspecto‬ ‭relevante‬ ‭refere-se‬ ‭ao‬ ‭impacto‬ ‭potencial‬ ‭do‬ ‭projeto‬ ‭na‬
+‭sociedade.‬ ‭Ao‬ ‭disponibilizar‬ ‭um‬ ‭espaço‬ ‭digital‬ ‭para‬ ‭o‬ ‭registro‬ ‭das‬ ‭vontades‬
+‭relacionadas‬ ‭ao‬ ‭fim‬‭da‬‭vida,‬‭o‬‭site‬‭pode‬‭atuar‬‭como‬‭um‬‭facilitador‬‭do‬‭diálogo‬‭entre‬
+‭pacientes,‬ ‭familiares‬ ‭e‬ ‭profissionais‬ ‭de‬ ‭saúde,‬ ‭reduzindo‬ ‭conflitos‬ ‭e‬ ‭incertezas‬‭em‬
+‭momentos‬ ‭críticos.‬ ‭Dessa‬ ‭forma,‬ ‭contribui‬ ‭para‬ ‭a‬ ‭tomada‬ ‭de‬ ‭decisões‬ ‭mais‬
+‭alinhadas‬ ‭aos‬ ‭valores‬‭do‬‭indivíduo,‬‭promovendo‬‭um‬‭cuidado‬‭mais‬‭ético,‬‭respeitoso‬
+‭e individualizado.‬
+        ‭Ademais,‬‭a‬‭proposta‬‭está‬‭alinhada‬‭com‬‭os‬‭princípios‬‭dos‬‭cuidados‬‭paliativos,‬
+‭que‬ ‭priorizam‬ ‭o‬ ‭alívio‬ ‭do‬ ‭sofrimento‬ ‭e‬ ‭a‬ ‭qualidade‬ ‭de‬ ‭vida,‬ ‭considerando‬ ‭não‬
+‭apenas‬ ‭os‬ ‭aspectos‬ ‭físicos,‬ ‭mas‬ ‭também‬ ‭emocionais,‬ ‭sociais‬ ‭e‬ ‭espirituais‬ ‭do‬
+‭paciente.‬ ‭Nesse‬ ‭contexto,‬ ‭as‬ ‭diretivas‬ ‭antecipadas‬ ‭de‬ ‭vontade‬ ‭tornam-se‬ ‭um‬
+‭instrumento‬ ‭essencial‬ ‭para‬‭garantir‬‭que‬‭o‬‭cuidado‬‭prestado‬‭esteja‬‭em‬‭consonância‬
+‭com‬ ‭os‬ ‭desejos‬ ‭do‬‭indivíduo,‬‭evitando‬‭intervenções‬‭desnecessárias‬‭e‬‭promovendo‬
+‭uma morte digna.‬
+        ‭Portanto,‬ ‭justifica-se‬ ‭a‬ ‭realização‬ ‭deste‬ ‭trabalho‬ ‭pela‬ ‭sua‬ ‭relevância‬
+‭acadêmica,‬ ‭social‬ ‭e‬ ‭ética,‬ ‭ao‬ ‭abordar‬ ‭um‬ ‭tema‬ ‭ainda‬ ‭pouco‬ ‭discutido,‬ ‭mas‬ ‭de‬
+‭extrema‬ ‭importância‬ ‭na‬ ‭prática‬ ‭em‬ ‭saúde.‬ ‭A‬ ‭utilização‬ ‭de‬ ‭uma‬ ‭ferramenta‬ ‭digital‬
+‭como‬ ‭meio‬ ‭de‬ ‭intervenção‬ ‭amplia‬ ‭as‬ ‭possibilidades‬ ‭de‬ ‭impacto‬ ‭do‬ ‭projeto,‬ ‭ao‬
+‭mesmo‬ ‭tempo‬ ‭em‬ ‭que‬ ‭proporciona‬ ‭aos‬ ‭estudantes‬ ‭uma‬ ‭experiência‬ ‭prática‬ ‭e‬
+‭significativa‬‭de‬‭aprendizagem,‬‭integrando‬‭conhecimentos‬‭teóricos‬‭e‬‭tecnológicos‬‭em‬
+‭prol da promoção da autonomia e da dignidade no cuidado em saúde.‬
+‭4 METODOLOGIA‬
+
+        ‭Trata-se‬ ‭de‬ ‭um‬ ‭estudo‬ ‭de‬ ‭abordagem‬ ‭qualitativa‬ ‭e‬ ‭quantitativa,‬ ‭de‬ ‭caráter‬
+‭exploratório‬‭e‬‭descritivo,‬‭desenvolvido‬‭no‬‭contexto‬‭de‬‭uma‬‭atividade‬‭acadêmica‬‭com‬
+‭estudantes‬ ‭do‬ ‭curso‬ ‭técnico‬ ‭em‬ ‭enfermagem.‬ ‭O‬ ‭estudo‬ ‭foi‬ ‭realizado‬ ‭em‬ ‭duas‬
+‭etapas:‬ ‭levantamento‬ ‭de‬ ‭dados‬ ‭e‬ ‭desenvolvimento‬ ‭de‬ ‭uma‬ ‭intervenção‬ ‭educativa‬
+‭em ambiente digital.‬
+        ‭Na‬ ‭primeira‬ ‭etapa,‬ ‭foi‬ ‭realizada‬ ‭uma‬ ‭pesquisa‬ ‭de‬ ‭campo‬ ‭com‬ ‭o‬‭objetivo‬‭de‬
+‭identificar‬ ‭o‬ ‭nível‬ ‭de‬ ‭conhecimento‬ ‭de‬ ‭profissionais‬ ‭da‬ ‭saúde‬ ‭e‬ ‭da‬ ‭população‬ ‭em‬
+‭geral‬ ‭acerca‬ ‭das‬ ‭diretivas‬ ‭antecipadas‬ ‭de‬ ‭vontade.‬ ‭Para‬ ‭a‬ ‭coleta‬ ‭de‬ ‭dados,‬
+‭utilizou-se‬ ‭a‬ ‭plataforma‬ ‭Google‬ ‭Forms,‬ ‭que‬ ‭possibilitou‬ ‭a‬ ‭elaboração‬ ‭e‬
+‭disseminação de um questionário estruturado.‬
+        ‭O‬ ‭instrumento‬ ‭de‬ ‭coleta‬ ‭foi‬ ‭composto‬ ‭por‬ ‭questões‬ ‭abertas‬ ‭e‬ ‭fechadas,‬
+‭permitindo‬ ‭tanto‬ ‭a‬ ‭obtenção‬ ‭de‬ ‭dados‬ ‭objetivos‬ ‭quanto‬ ‭a‬ ‭exploração‬ ‭das‬
+‭percepções‬ ‭e‬ ‭conhecimentos‬ ‭dos‬ ‭participantes‬ ‭sobre‬ ‭o‬ ‭tema.‬ ‭A‬ ‭pesquisa‬ ‭foi‬
+‭direcionada‬ ‭a‬ ‭dois‬ ‭públicos‬ ‭distintos:‬ ‭profissionais‬ ‭da‬ ‭área‬ ‭da‬ ‭saúde‬ ‭e‬ ‭indivíduos‬
+‭leigos,‬ ‭com‬ ‭o‬ ‭intuito‬ ‭de‬ ‭comparar‬ ‭diferentes‬ ‭níveis‬ ‭de‬ ‭compreensão‬ ‭e‬ ‭identificar‬
+‭possíveis lacunas no conhecimento.‬
+        ‭A‬‭divulgação‬‭do‬‭questionário‬‭ocorreu‬‭por‬‭meio‬‭de‬‭redes‬‭sociais‬‭e‬‭aplicativos‬
+‭de‬ ‭mensagens,‬ ‭caracterizando‬ ‭uma‬ ‭amostragem‬ ‭por‬ ‭conveniência.‬ ‭A‬ ‭participação‬
+‭foi‬ ‭voluntária,‬ ‭garantindo-se‬ ‭o‬ ‭anonimato‬ ‭dos‬ ‭respondentes‬ ‭e‬ ‭o‬ ‭uso‬ ‭dos‬ ‭dados‬
+‭exclusivamente para fins acadêmicos.‬
+        ‭Após‬ ‭a‬ ‭coleta,‬ ‭os‬ ‭dados‬ ‭quantitativos‬ ‭foram‬ ‭analisados‬ ‭de‬‭forma‬‭descritiva,‬
+‭por‬ ‭meio‬ ‭da‬ ‭organização‬ ‭em‬ ‭frequências‬ ‭e‬ ‭percentuais,‬ ‭enquanto‬ ‭as‬ ‭respostas‬
+‭discursivas‬ ‭foram‬ ‭analisadas‬ ‭qualitativamente,‬ ‭buscando‬ ‭identificar‬ ‭padrões,‬
+‭percepções‬ ‭recorrentes‬ ‭e‬ ‭fragilidades‬ ‭no‬ ‭entendimento‬ ‭sobre‬ ‭as‬ ‭diretivas‬
+‭antecipadas de vontade.‬
+        ‭Os‬ ‭resultados‬ ‭obtidos‬ ‭evidenciaram‬ ‭uma‬ ‭limitação‬ ‭significativa‬ ‭no‬
+‭conhecimento‬ ‭tanto‬ ‭entre‬ ‭profissionais‬ ‭da‬ ‭saúde‬ ‭quanto‬ ‭na‬ ‭população‬ ‭em‬ ‭geral,‬
+‭especialmente‬ ‭no‬ ‭que‬ ‭se‬ ‭refere‬ ‭ao‬ ‭conceito,‬ ‭à‬ ‭aplicabilidade‬ ‭e‬ ‭à‬ ‭importância‬ ‭das‬
+‭diretivas antecipadas de vontade no contexto dos cuidados de final de vida.‬
+        ‭Diante‬ ‭desse‬ ‭cenário,‬ ‭desenvolveu-se‬ ‭a‬ ‭segunda‬ ‭etapa‬ ‭do‬ ‭estudo,‬ ‭que‬
+‭consistiu‬ ‭na‬‭elaboração‬‭de‬‭um‬‭site‬‭educativo‬‭como‬‭intervenção.‬‭A‬‭proposta‬‭do‬‭site‬
+‭foi‬ ‭concebida‬ ‭com‬ ‭o‬ ‭objetivo‬ ‭de‬ ‭ampliar‬ ‭o‬ ‭acesso‬ ‭à‬ ‭informação,‬ ‭promover‬ ‭a‬
+‭conscientização‬ ‭sobre‬ ‭o‬ ‭tema‬ ‭e‬ ‭oferecer‬ ‭um‬ ‭espaço‬ ‭acessível‬ ‭para‬ ‭que‬ ‭os‬
+‭indivíduos‬‭possam‬‭registrar‬‭suas‬‭preferências‬‭relacionadas‬‭aos‬‭cuidados‬‭de‬‭final‬‭de‬
+‭vida.‬
+          ‭O‬‭desenvolvimento‬‭do‬‭site‬‭foi‬‭baseado‬‭nas‬‭lacunas‬‭identificadas‬‭na‬‭pesquisa‬
+‭inicial,‬ ‭buscando‬ ‭utilizar‬ ‭uma‬ ‭linguagem‬ ‭clara,‬ ‭acessível‬ ‭e‬ ‭fundamentada‬ ‭em‬
+‭princípios‬ ‭éticos‬ ‭e‬ ‭científicos.‬ ‭A‬ ‭construção‬ ‭da‬ ‭ferramenta‬ ‭digital‬ ‭também‬ ‭teve‬
+‭caráter‬ ‭pedagógico,‬ ‭envolvendo‬ ‭os‬ ‭estudantes‬ ‭no‬ ‭processo‬ ‭de‬ ‭produção‬ ‭de‬
+‭conteúdo, organização das informações e reflexão crítica sobre a temática.‬
+          ‭Dessa‬ ‭forma,‬ ‭a‬‭metodologia‬‭adotada‬‭permitiu‬‭não‬‭apenas‬‭a‬‭identificação‬‭de‬
+‭uma‬ ‭problemática‬ ‭relevante,‬ ‭mas‬ ‭também‬ ‭a‬ ‭proposição‬ ‭de‬ ‭uma‬ ‭estratégia‬ ‭prática‬
+‭de‬ ‭intervenção,‬ ‭articulando‬ ‭ensino,‬ ‭pesquisa‬ ‭e‬ ‭extensão‬ ‭no‬ ‭contexto‬ ‭da‬ ‭formação‬
+‭em saúde.‬
+‭5 ANÁLISE DOS DADOS‬
+
+
+        ‭A‬ ‭ausência‬ ‭de‬ ‭uma‬ ‭lei‬ ‭federal‬ ‭que‬ ‭regulamente‬ ‭as‬ ‭DAVs‬ ‭no‬ ‭Brasil‬‭também‬
+‭colabora‬ ‭para‬ ‭a‬ ‭pouca‬ ‭divulgação‬ ‭e‬ ‭conhecimento‬ ‭do‬ ‭tema,‬ ‭atualmente,‬ ‭com‬ ‭a‬
+‭aprovação‬ ‭do‬ ‭Estatuto‬ ‭dos‬ ‭Direitos‬ ‭do‬ ‭Paciente,‬ ‭o‬ ‭cenário‬ ‭muda,‬ ‭trazendo‬ ‭uma‬
+‭maior visão e validação a DAV.‬
+        ‭Embora‬‭exista‬‭a‬‭Resolução‬‭nº‬‭1.995/2012‬‭do‬‭Conselho‬‭Federal‬‭de‬‭Medicina‬
+‭(CFM),‬ ‭que‬ ‭orienta‬ ‭os‬ ‭médicos‬ ‭a‬ ‭respeitar‬ ‭a‬ ‭vontade‬ ‭do‬ ‭paciente,‬ ‭ela‬ ‭não‬ ‭tem‬ ‭a‬
+‭mesma‬ ‭força‬ ‭de‬ ‭uma‬ ‭lei‬ ‭e‬ ‭pode‬‭gerar‬‭insegurança‬‭jurídica‬‭para‬‭a‬‭equipe,‬‭além‬‭de‬
+‭incerteza‬ ‭para‬ ‭instituições,‬ ‭a‬ ‭falta‬ ‭de‬ ‭regulamentação‬ ‭legal‬ ‭pode‬ ‭fazer‬ ‭com‬ ‭que‬
+‭algumas‬‭instituições‬‭de‬‭saúde‬‭não‬‭se‬‭sintam‬‭seguras‬‭para‬‭considerar‬‭a‬‭validade‬‭do‬
+‭documento.‬
+        ‭Ao‬‭realizar‬‭a‬‭coleta‬‭de‬‭dados‬‭foi‬‭possível‬‭perceber‬‭esta‬‭fragilidade‬‭e‬‭falta‬‭de‬
+‭conhecimento‬ ‭dos‬ ‭profissionais‬ ‭que‬ ‭atuam‬ ‭em‬ ‭instituições‬ ‭de‬ ‭saúde‬ ‭assim‬ ‭como‬
+‭dos‬ ‭pacientes,‬ ‭desconhecendo‬ ‭seus‬ ‭próprios‬ ‭direitos‬ ‭frente‬ ‭a‬ ‭realização‬ ‭do‬
+‭documento.‬
+
+‭5.1 Dificuldade em abordar o tema da morte‬
+
+        ‭Muitas‬ ‭pessoas‬ ‭evitam‬ ‭pensar‬ ‭e‬ ‭conversar‬ ‭sobre‬ ‭a‬ ‭morte‬ ‭ou‬ ‭doenças‬
+‭incuráveis.‬ ‭Isso‬ ‭dificulta‬ ‭o‬ ‭planejamento‬ ‭para‬ ‭o‬‭fim‬‭da‬‭vida,‬‭incluindo‬‭a‬‭elaboração‬
+‭de‬ ‭um‬ ‭testamento‬ ‭vital.‬ ‭O‬ ‭tema‬ ‭pode‬ ‭gerar‬ ‭desconforto‬ ‭e‬ ‭ansiedade,‬ ‭tornando-se‬
+‭um tabu na sociedade.‬
+        ‭Essa‬‭resistência‬‭cultural‬‭impede‬‭que‬‭o‬‭assunto‬‭seja‬‭tratado‬‭com‬‭naturalidade‬
+‭e‬ ‭que‬ ‭mais‬ ‭pessoas‬ ‭tenham‬ ‭acesso‬ ‭às‬ ‭informações‬ ‭necessárias‬‭para‬‭exercer‬‭sua‬
+‭autonomia sobre decisões médicas no fim da vida.‬
+         ‭Os‬‭resultados‬‭desta‬‭pesquisa‬‭indicam‬‭que,‬‭entre‬‭os‬‭profissionais‬‭de‬‭saúde,‬
+‭51,6%‬‭afirmaram‬‭conhecer‬‭o‬‭testamento‬‭vital,‬‭enquanto‬‭48,4%‬‭nunca‬‭ouviram‬‭falar‬
+‭sobre o tema (Gráfico 1).‬
+                                 ‭Gráfico 1: Conhece o testamento vital?‬
+
+
+
+
+                                     ‭Fonte: Elaborado pelos autores, 2025.‬
+
+
+        ‭Essa‬ ‭limitação‬ ‭de‬ ‭conhecimento‬ ‭também‬ ‭foi‬ ‭observada‬ ‭em‬ ‭outros‬ ‭estudos,‬
+‭como‬ ‭o‬ ‭de‬ ‭Santos‬ ‭et‬‭al.‬‭(2021),‬‭que‬‭apontam‬‭que‬‭o‬‭tema‬‭ainda‬‭é‬‭pouco‬‭abordado‬
+‭durante‬ ‭a‬ ‭formação‬‭acadêmica‬‭em‬‭enfermagem‬‭e‬‭medicina,‬‭o‬‭que‬‭contribui‬‭para‬‭a‬
+‭insegurança‬‭dos‬‭profissionais‬‭diante‬‭de‬‭situações‬‭que‬‭envolvem‬‭decisões‬‭no‬‭fim‬‭da‬
+‭vida.‬ ‭De‬ ‭acordo‬ ‭com‬ ‭Silva‬ ‭e‬ ‭Zoboli‬ ‭(2019),‬ ‭a‬ ‭falta‬ ‭de‬ ‭capacitação‬ ‭sobre‬ ‭diretivas‬
+‭antecipadas‬ ‭de‬ ‭vontade‬ ‭nos‬ ‭cursos‬ ‭da‬ ‭área‬ ‭da‬ ‭saúde‬ ‭é‬ ‭um‬ ‭dos‬ ‭principais‬‭fatores‬
+‭que dificultam sua aplicação prática nos serviços.‬
+          ‭Além‬ ‭disso,‬ ‭apenas‬ ‭12,5%‬ ‭dos‬ ‭profissionais‬ ‭(Gráfico‬ ‭2)‬ ‭relataram‬ ‭ter‬
+‭atendido‬‭pacientes‬‭com‬‭testamento‬‭vital,‬‭o‬‭que‬‭reforça‬‭a‬‭baixa‬‭frequência‬‭de‬‭uso‬‭do‬
+‭documento‬ ‭na‬ ‭rotina‬ ‭hospitalar.‬ ‭Conforme‬ ‭Bertachi‬ ‭et‬ ‭al.‬ ‭(2020),‬ ‭apesar‬ ‭de‬ ‭o‬
+‭Conselho‬ ‭Federal‬ ‭de‬ ‭Medicina‬ ‭reconhecer‬ ‭a‬ ‭validade‬ ‭das‬ ‭diretivas‬ ‭antecipadas‬
+‭desde‬‭a‬‭Resolução‬‭CFM‬‭nº‬‭1.995/2012,‬‭o‬‭documento‬‭ainda‬‭é‬‭pouco‬‭difundido‬‭entre‬
+‭os‬‭pacientes,‬‭o‬‭que‬‭reflete‬‭também‬‭a‬‭falta‬‭de‬‭preparo‬‭das‬‭equipes‬‭em‬‭incentivar‬‭sua‬
+‭elaboração.‬
+                                ‭Gráfico 2: Conhece o testamento vital?‬
+
+
+
+
+                                ‭Fonte: Elaborado pelos autores, 2025.‬
+
+
+        ‭A‬ ‭pesquisa‬ ‭mostrou‬ ‭também‬ ‭que‬ ‭76,6%‬ ‭dos‬ ‭profissionais‬ ‭não‬ ‭se‬ ‭sentem‬
+‭preparados‬ ‭para‬ ‭orientar‬ ‭os‬ ‭pacientes‬ ‭sobre‬ ‭o‬ ‭testamento‬ ‭vital‬ ‭(Gráfico‬ ‭3).‬ ‭Esse‬
+‭achado‬‭é‬‭compatível‬‭com‬‭a‬‭literatura,‬‭que‬‭evidencia‬‭a‬‭necessidade‬‭de‬‭capacitação‬
+‭continuada‬‭sobre‬‭ética,‬‭bioética‬‭e‬‭cuidados‬‭paliativos‬‭(Santos‬‭et‬‭al.,‬‭2022).‬‭Segundo‬
+‭Pessini‬‭(2017),‬‭a‬‭abordagem‬‭da‬‭terminalidade‬‭da‬‭vida‬‭ainda‬‭é‬‭permeada‬‭por‬‭tabus‬
+‭e‬ ‭desconfortos,‬ ‭o‬ ‭que‬ ‭torna‬ ‭essencial‬ ‭o‬ ‭treinamento‬ ‭das‬ ‭equipes‬ ‭para‬ ‭o‬ ‭diálogo‬
+‭sensível e humanizado com pacientes e familiares‬
+
+
+              ‭Gráfico 3: Você se sente preparado para orientar o paciente sobre o‬
+                                         ‭testamento vital?‬
+
+
+
+
+                                ‭Fonte: Elaborado pelos autores, 2025.‬
+        ‭Um‬ ‭dos‬ ‭principais‬ ‭desafios‬ ‭apontados‬ ‭pelos‬ ‭participantes‬‭foi‬‭a‬‭influência‬‭da‬
+‭família‬‭e‬‭o‬‭desconhecimento‬‭sobre‬‭o‬‭tema,‬‭aspectos‬‭também‬‭descritos‬‭por‬‭Oliveira‬
+‭e‬ ‭Fortes‬ ‭(2020),‬ ‭que‬‭destacam‬‭que‬‭os‬‭familiares‬‭muitas‬‭vezes‬‭assumem‬‭um‬‭papel‬
+‭decisório‬ ‭dominante,‬ ‭mesmo‬ ‭quando‬ ‭há‬ ‭manifestação‬ ‭prévia‬ ‭do‬ ‭paciente.‬ ‭Esse‬
+‭conflito‬ ‭ético‬ ‭evidencia‬ ‭a‬ ‭importância‬ ‭de‬ ‭protocolos‬ ‭institucionais‬ ‭que‬ ‭orientem‬ ‭a‬
+‭equipe‬‭sobre‬‭como‬‭agir‬‭diante‬‭de‬‭divergências,‬‭além‬‭de‬‭estratégias‬‭educativas‬‭onde‬
+‭elucidam-se‬ ‭os‬ ‭direitos‬ ‭dos‬ ‭paciente‬‭e‬‭que‬‭esses‬‭possam‬‭se‬‭fazer‬‭valer‬‭deste‬‭nos‬
+‭cuidados‬‭de‬‭final‬‭de‬‭vida,‬‭respeitando‬‭as‬‭individualidades‬‭e‬‭particularidades‬‭de‬‭cada‬
+‭pessoa.‬
+        ‭A‬‭maioria‬‭dos‬‭profissionais‬‭(76,6%)‬‭também‬‭afirmou‬‭que‬‭a‬‭criação‬‭de‬‭um‬‭site‬
+‭ou‬ ‭plataforma‬ ‭digital‬ ‭poderia‬ ‭facilitar‬ ‭o‬ ‭acesso‬ ‭e‬ ‭a‬ ‭divulgação‬ ‭do‬ ‭testamento‬ ‭vital‬
+‭(Gráfico‬ ‭4).‬ ‭Essa‬ ‭percepção‬ ‭corrobora‬ ‭com‬ ‭Costa‬ ‭e‬ ‭Lima‬ ‭(2021),‬ ‭que‬ ‭sugerem‬ ‭o‬
+‭uso‬‭de‬‭ferramentas‬‭tecnológicas‬‭para‬‭ampliar‬‭o‬‭acesso‬‭à‬‭informação‬‭e‬‭simplificar‬‭o‬
+‭registro‬‭de‬‭diretivas‬‭antecipadas,‬‭promovendo‬‭autonomia‬‭e‬‭segurança‬‭jurídica‬‭para‬
+‭pacientes e profissionais.‬
+
+
+ ‭Gráfico 4: A criação de um site que disponibilizasse o testamento vital ajudaria no‬
+                                             ‭seu trabalho?‬
+
+
+
+
+                                 ‭Fonte: Elaborado pelos autores, 2025.‬
+
+
+
+
+        ‭Em‬ ‭relação‬ ‭à‬ ‭comunidade,‬ ‭observou-se‬ ‭um‬ ‭baixo‬ ‭conhecimento‬ ‭sobre‬ ‭o‬
+‭testamento‬‭vital,‬‭onde‬‭73,6%‬‭nunca‬‭ouviram‬‭falar‬‭(Gráfico‬‭5),‬‭o‬‭que‬‭reflete‬‭a‬‭falta‬‭de‬
+‭campanhas‬ ‭educativas‬ ‭e‬ ‭discussões‬ ‭públicas‬ ‭sobre‬ ‭o‬ ‭tema.‬ ‭Segundo‬ ‭Carvalho‬ ‭e‬
+‭Zoboli‬ ‭(2018),‬ ‭a‬ ‭população‬ ‭em‬ ‭geral‬ ‭desconhece‬ ‭seus‬ ‭direitos‬ ‭relacionados‬ ‭à‬
+‭autonomia em saúde, o que dificulta a prática das diretivas antecipadas.‬
+
+
+                      ‭Gráfico 4: Você já ouviu falar em testamento vital?‬
+
+
+
+
+                                ‭Fonte: Elaborado pelos autores, 2025.‬
+
+
+        ‭Apesar‬ ‭disso,‬ ‭muitos‬ ‭participantes‬ ‭relataram‬ ‭já‬ ‭ter‬ ‭refletido‬ ‭sobre‬ ‭decisões‬
+‭relacionadas‬ ‭a‬ ‭cuidados‬ ‭médicos‬ ‭e‬ ‭doação‬ ‭de‬ ‭órgãos,‬ ‭o‬ ‭que‬ ‭demonstra‬ ‭abertura‬
+‭para‬‭discutir‬‭o‬‭tema.‬‭Conforme‬‭Ribeiro‬‭et‬‭al.‬‭(2022),‬‭a‬‭discussão‬‭sobre‬‭o‬‭fim‬‭da‬‭vida‬
+‭vem‬ ‭crescendo,‬ ‭especialmente‬ ‭entre‬ ‭pessoas‬ ‭com‬ ‭maior‬ ‭escolaridade‬ ‭e‬ ‭acesso‬ ‭à‬
+‭informação, mas ainda carece de espaços formais para orientação.‬
+        ‭Por‬ ‭fim,‬ ‭o‬ ‭fato‬ ‭de‬ ‭grande‬ ‭parte‬ ‭dos‬ ‭respondentes‬ ‭nunca‬ ‭ter‬ ‭pensado‬ ‭em‬
+‭nomear‬ ‭procuradores‬ ‭ou‬ ‭limitar‬ ‭medidas‬ ‭invasivas‬ ‭confirma‬ ‭que‬ ‭o‬ ‭conceito‬ ‭de‬
+‭autonomia‬‭ainda‬‭é‬‭pouco‬‭aplicado‬‭na‬‭prática‬‭cotidiana.‬‭De‬‭acordo‬‭com‬‭Beauchamp‬
+‭e‬ ‭Childress‬ ‭(2013),‬ ‭o‬ ‭princípio‬‭da‬‭autonomia‬‭exige‬‭não‬‭apenas‬‭o‬‭direito‬‭de‬‭decidir,‬
+‭mas também o acesso à informação adequada para fazê-lo de forma consciente.‬
+
+
+
+‭5.2 ANÁLISE PROFISSIONAL‬
+
+
+
+    ‭Faixa etária:‬
+    ‭25–39 anos: 48,4%‬
+    ‭40–59 anos: 43,8%‬
+    ‭outras: 7,8%‬
+‭Área de atuação:‬
+‭Enfermeiros: 45%;‬
+‭Técnicos de enfermagem: 28%‬
+‭outras: 27%‬
+
+
+
+
+‭Tempo de formação:‬
+‭<1 ano: 51%;‬
+‭outras: 30,2%‬
+    ‭6–7 anos: 18,8%‬
+
+
+‭Local de atuação:‬
+‭Hospitais: 65%‬
+‭outros: 35%‬
+
+
+‭Já‬ ‭presenciou‬ ‭discordância‬ ‭entre‬ ‭paciente‬ ‭e‬ ‭familiar‬ ‭quanto‬ ‭a‬
+‭terminalidade:‬
+‭Sim‬‭:‬‭53,1%‬
+‭Não: 46,9%‬
+      ‭Quais os maiores desafios da aplicação do testamento vital:‬
+      ‭Principais desafios:‬
+       ‭Influência da família e desconhecimento do tema‬
+
+
+
+
+‭Quais‬ ‭estratégias‬ ‭ajudariam‬ ‭para‬ ‭melhorar‬ ‭o‬ ‭conhecimento‬ ‭sobre‬ ‭o‬
+‭testamento vital:‬
+   ‭Orientação‬ ‭a‬ ‭pacientes/familiares,‬ ‭capacitação,‬ ‭divulgação‬ ‭digital,‬ ‭rodas‬ ‭de‬
+   ‭conversa.‬
+
+
+
+
+‭Dados dos participantes: COMUNIDADE‬
+
+
+‭Faixa etária:‬
+‭40–59 anos: 45,3%‬
+‭25–39 anos: 37,2%‬
+‭Outras: 17,5%‬
+
+
+‭Gênero:‬
+‭Feminino: 75,9%‬
+‭Masculino: 24,1%‬
+‭Já pensou em fazer um testamento vital:‬
+‭Não: 73,3%‬
+‭Sim: 26,7%‬
+
+
+
+
+‭Já conversou com a família sobre o tema:‬
+‭Não: 69%‬
+‭Sim: 31%‬
+‭Já conversou com a família sobre doação de órgãos:‬
+‭Sim: 60,9%‬
+‭Não: 39,1%‬
+
+
+
+
+‭Já pensou sobre limitações de medidas invasivas em caso de doença grave:‬
+‭Não: 59,8%‬
+‭Sim: 40,2%‬
+
+
+
+
+‭Já pensou em nomear procuradores para tomar decisões‬‭médicas:‬
+‭Não: 63,2%‬
+‭Sim: 36,8%‬
+‭sim, quem seria o procurador‬‭:‬
+‭Maioria indica mãe, pai ou filhos‬
+
+
+
+
+‭5.3 CONCLUSÃO DA DISCUSSÃO‬
+
+        ‭Os‬‭resultados‬‭obtidos‬‭reforçam‬‭o‬‭que‬‭a‬‭literatura‬‭já‬‭aponta:‬‭o‬‭testamento‬‭vital‬
+‭ainda‬‭é‬‭pouco‬‭conhecido‬‭e‬‭pouco‬‭aplicado,‬‭tanto‬‭por‬‭profissionais‬‭de‬‭saúde‬‭quanto‬
+‭pela‬‭comunidade.‬‭As‬‭principais‬‭barreiras‬‭identificadas‬‭são‬‭a‬‭falta‬‭de‬‭conhecimento,‬
+‭a‬‭influência‬‭familiar‬‭e‬‭a‬‭ausência‬‭de‬‭protocolos‬‭institucionais.‬‭Diante‬‭disso,‬‭torna-se‬
+‭fundamental‬ ‭investir‬ ‭em‬ ‭educação‬ ‭permanente,‬ ‭divulgação‬ ‭digital‬ ‭e‬ ‭políticas‬ ‭de‬
+‭sensibilização,‬ ‭para‬ ‭que‬ ‭a‬ ‭autonomia‬ ‭do‬ ‭paciente‬‭seja‬‭respeitada‬‭de‬‭forma‬‭ética‬‭e‬
+‭segura.‬
+‭6 FUNDAMENTAÇÃO TEÓRICA‬
+
+
+‭6.1 CONCEITO E FINALIDADE‬
+
+
+        ‭O‬‭Testamento‬‭Vital,‬‭também‬‭conhecido‬‭como‬‭Diretiva‬‭Antecipada‬‭de‬‭Vontade‬
+‭(DAV),‬‭é‬‭um‬‭documento‬‭no‬‭qual‬‭uma‬‭pessoa‬‭manifesta,‬‭de‬‭forma‬‭antecipada,‬‭suas‬
+‭preferências‬ ‭sobre‬ ‭tratamentos‬ ‭médicos‬ ‭e‬ ‭cuidados‬ ‭de‬ ‭saúde,‬ ‭caso‬ ‭venha‬ ‭a‬ ‭ficar‬
+‭incapacitada‬ ‭de‬ ‭se‬ ‭comunicar‬ ‭ou‬ ‭tomar‬ ‭decisões.‬ ‭Esse‬ ‭instrumento‬ ‭visa‬ ‭garantir‬
+‭que‬ ‭as‬ ‭escolhas‬ ‭do‬ ‭paciente‬ ‭sejam‬ ‭respeitadas,‬ ‭mesmo‬ ‭em‬‭situações‬‭em‬‭que‬‭ele‬
+‭não‬ ‭possa‬‭expressar‬‭sua‬‭vontade‬‭diretamente,‬‭como‬‭em‬‭casos‬‭de‬‭doenças‬‭graves‬
+‭ou‬ ‭terminais.‬ ‭O‬ ‭Testamento‬ ‭Vital‬ ‭se‬ ‭baseia‬ ‭nos‬ ‭princípios‬ ‭da‬ ‭autonomia‬ ‭e‬ ‭da‬
+‭dignidade‬ ‭humana,‬‭proporcionando‬‭ao‬‭indivíduo‬‭o‬‭direito‬‭de‬‭exercer‬‭controle‬‭sobre‬
+‭seu corpo e o tratamento a ser seguido (CHEHUEN, 2022).‬
+        ‭Em‬ ‭termos‬ ‭práticos,‬ ‭o‬ ‭Testamento‬ ‭Vital‬ ‭permite‬ ‭que‬ ‭a‬ ‭pessoa‬ ‭defina‬
+‭antecipadamente‬ ‭questões‬ ‭como‬ ‭o‬ ‭uso‬ ‭de‬ ‭tratamentos‬ ‭invasivos,‬ ‭a‬ ‭recusa‬ ‭de‬
+‭medidas‬ ‭de‬ ‭reanimação,‬ ‭ou‬ ‭a‬ ‭decisão‬ ‭de‬ ‭não‬ ‭realizar‬ ‭certos‬ ‭procedimentos‬
+‭médicos‬ ‭em‬ ‭caso‬ ‭de‬ ‭terminalidade.‬ ‭Ele‬ ‭também‬ ‭pode‬ ‭incluir‬ ‭diretrizes‬ ‭sobre‬ ‭a‬
+‭doação‬‭de‬‭órgãos,‬‭a‬‭nomeação‬‭de‬‭um‬‭representante‬‭legal‬‭de‬‭confiança‬‭para‬‭tomar‬
+‭decisões‬ ‭em‬ ‭seu‬ ‭nome,‬ ‭e‬ ‭a‬ ‭escolha‬ ‭do‬ ‭local‬ ‭de‬ ‭cuidados‬ ‭(hospital,‬ ‭domicílio‬ ‭ou‬
+‭unidade‬ ‭de‬ ‭cuidados‬ ‭paliativos).‬ ‭Essas‬ ‭decisões,‬‭quando‬‭formalmente‬‭registradas,‬
+‭garantem‬ ‭segurança‬ ‭jurídica‬ ‭e‬ ‭ética‬ ‭para‬ ‭os‬ ‭profissionais‬ ‭de‬ ‭saúde,‬ ‭assegurando‬
+‭que‬ ‭as‬ ‭vontades‬ ‭do‬ ‭paciente‬ ‭sejam‬ ‭cumpridas‬ ‭de‬ ‭acordo‬ ‭com‬ ‭suas‬ ‭preferências‬
+‭pessoais (DADALTO, 2017; MERGULHÃO, 2024).‬
+
+
+‭6.2 PRINCIPAIS ASPECTOS CONTEMPLADOS‬
+
+
+        ‭Entre os principais aspectos abordados pelo Testamento Vital, destacam-se:‬
+‭Reanimação‬ ‭cardiopulmonar,‬ ‭ventilação‬ ‭mecânica‬ ‭e‬ ‭extubação:‬ ‭o‬ ‭paciente‬ ‭pode‬
+‭decidir‬ ‭se‬ ‭deseja‬ ‭ou‬ ‭não‬ ‭a‬ ‭realização‬ ‭de‬ ‭procedimentos‬ ‭invasivos‬ ‭em‬ ‭caso‬ ‭de‬
+‭insuficiência respiratória ou parada cardíaca.‬
+        ‭Doação‬ ‭de‬ ‭órgãos:‬ ‭permite‬ ‭que‬ ‭o‬ ‭paciente‬ ‭expresse‬ ‭sua‬ ‭vontade‬ ‭quanto‬ ‭à‬
+‭doação‬ ‭de‬ ‭órgãos,‬ ‭seja‬ ‭após‬ ‭a‬ ‭morte‬ ‭ou‬ ‭ainda‬ ‭em‬ ‭vida,‬ ‭sempre‬ ‭respeitando‬
+‭princípios éticos e de dignidade.‬
+‭Indicação‬ ‭de‬ ‭representante‬ ‭legal‬ ‭de‬ ‭confiança:‬ ‭garante‬ ‭que‬ ‭alguém‬ ‭de‬ ‭sua‬
+‭confiança‬ ‭seja‬ ‭nomeado‬ ‭para‬ ‭tomar‬ ‭decisões‬ ‭em‬ ‭seu‬ ‭nome,‬ ‭caso‬ ‭o‬ ‭paciente‬ ‭não‬
+‭possa mais se comunicar ou decidir.‬
+        ‭Preferência‬ ‭pelo‬ ‭local‬ ‭de‬ ‭cuidados:‬ ‭o‬ ‭paciente‬ ‭pode‬‭escolher‬‭se‬‭prefere‬‭ser‬
+‭tratado‬ ‭em‬ ‭ambiente‬ ‭hospitalar,‬ ‭domiciliar‬ ‭ou‬ ‭em‬ ‭unidades‬ ‭de‬ ‭cuidados‬ ‭paliativos,‬
+‭promovendo conforto e bem-estar durante o processo de cuidado.‬
+        ‭O‬ ‭registro‬ ‭formal‬ ‭dessas‬ ‭disposições‬ ‭no‬ ‭Testamento‬ ‭Vital‬ ‭proporciona‬
+‭segurança‬ ‭ética‬ ‭e‬ ‭jurídica,‬ ‭assegurando‬ ‭que‬ ‭a‬ ‭autonomia‬ ‭do‬ ‭paciente‬ ‭seja‬
+‭preservada‬ ‭e‬ ‭prevenindo‬ ‭possíveis‬ ‭conflitos‬ ‭familiares‬ ‭e‬ ‭institucionais‬ ‭durante‬ ‭o‬
+‭processo de tomada de decisão sobre os cuidados de saúde (MERGULHÃO, 2024).‬
+        ‭Embora‬ ‭o‬ ‭Testamento‬ ‭Vital‬ ‭compartilhe‬ ‭algumas‬ ‭semelhanças‬ ‭com‬ ‭o‬
+‭testamento‬ ‭civil,‬ ‭que‬ ‭trata‬ ‭da‬ ‭divisão‬ ‭de‬ ‭bens‬ ‭após‬ ‭a‬ ‭morte,‬ ‭ele‬ ‭se‬ ‭distingue‬ ‭pela‬
+‭sua‬ ‭aplicação‬ ‭durante‬ ‭a‬ ‭vida,‬ ‭tratando‬ ‭de‬‭questões‬‭de‬‭saúde‬‭e‬‭cuidados‬‭médicos,‬
+‭ao‬ ‭invés‬ ‭de‬ ‭bens‬ ‭materiais.‬ ‭Seu‬ ‭objetivo‬ ‭é‬ ‭garantir‬ ‭que,‬ ‭em‬ ‭momentos‬ ‭críticos,‬
+‭como‬ ‭em‬ ‭uma‬ ‭doença‬ ‭terminal,‬ ‭o‬ ‭paciente‬ ‭tenha‬ ‭a‬ ‭autonomia‬ ‭de‬ ‭decidir‬ ‭sobre‬ ‭o‬
+‭tratamento,‬‭evitando‬‭intervenções‬‭indesejadas‬‭e‬‭respeitando‬‭sua‬‭visão‬‭de‬‭dignidade‬
+‭(MARTINS‬‭et‬‭al.,‬‭2023).‬‭O‬‭Testamento‬‭Vital,‬‭portanto,‬‭é‬‭uma‬‭ferramenta‬‭importante‬
+‭para‬ ‭o‬ ‭respeito‬ ‭à‬ ‭liberdade‬ ‭de‬ ‭escolha‬ ‭do‬ ‭paciente,‬ ‭permitindo‬ ‭que‬ ‭as‬ ‭decisões‬
+‭médicas sejam alinhadas aos seus valores e crenças pessoais.‬
+        ‭No‬ ‭contexto‬ ‭ético‬ ‭e‬ ‭jurídico,‬ ‭o‬ ‭Testamento‬ ‭Vital‬ ‭reforça‬ ‭o‬ ‭princípio‬ ‭da‬
+‭autonomia‬‭na‬‭bioética,‬‭assegurando‬‭ao‬‭paciente‬‭o‬‭direito‬‭de‬‭decidir‬‭sobre‬‭o‬‭próprio‬
+‭corpo.‬ ‭No‬ ‭Brasil,‬ ‭embora‬ ‭o‬ ‭Testamento‬ ‭Vital‬ ‭seja‬ ‭reconhecido‬ ‭pelo‬ ‭Conselho‬
+‭Federal‬ ‭de‬ ‭Medicina‬ ‭(CFM)‬ ‭através‬ ‭da‬ ‭Resolução‬ ‭nº‬ ‭1.995/2012,‬ ‭ainda‬ ‭falta‬ ‭uma‬
+‭legislação‬ ‭federal‬ ‭específica‬ ‭que‬ ‭regule‬ ‭de‬ ‭forma‬ ‭clara‬ ‭e‬ ‭formal‬ ‭esse‬ ‭processo.‬ ‭A‬
+‭ausência‬ ‭de‬ ‭uma‬ ‭norma‬ ‭legal‬ ‭definitiva‬ ‭cria‬ ‭insegurança‬ ‭jurídica‬ ‭para‬ ‭os‬
+‭profissionais‬‭de‬‭saúde,‬‭que‬‭muitas‬‭vezes‬‭enfrentam‬‭dilemas‬‭éticos‬‭ao‬‭tentar‬‭cumprir‬
+‭as vontades do paciente em um cenário de incerteza legal (MANO, 2021).‬
+
+
+‭6.3 DIMENSÃO ÉTICA E HUMANIZAÇÃO DO CUIDADO‬
+
+
+        ‭O‬‭Testamento‬‭Vital‬‭é‬‭um‬‭dos‬‭maiores‬‭exemplos‬‭práticos‬‭da‬‭bioética‬‭aplicada‬
+‭à‬ ‭saúde,‬ ‭pois‬ ‭fortalece‬ ‭o‬ ‭respeito‬ ‭à‬ ‭autonomia‬ ‭e‬ ‭aos‬ ‭valores‬ ‭individuais‬ ‭de‬ ‭cada‬
+‭paciente.‬ ‭Ele‬ ‭também‬ ‭contribui‬ ‭para‬ ‭a‬ ‭humanização‬‭do‬‭cuidado,‬‭promovendo‬‭uma‬
+‭assistência baseada na empatia, no diálogo e na dignidade (MERGULHÃO, 2024).‬
+‭Segundo‬ ‭Vieira‬ ‭Bomtempo‬ ‭(2020),‬‭a‬‭humanização‬‭implica‬‭uma‬‭relação‬‭de‬‭cuidado‬
+‭mais‬ ‭sensível‬ ‭e‬ ‭ética,‬ ‭na‬ ‭qual‬ ‭as‬ ‭decisões‬ ‭médicas‬ ‭consideram‬ ‭o‬ ‭contexto‬
+‭emocional,‬ ‭espiritual‬ ‭e‬‭social‬‭do‬‭paciente.‬‭As‬‭diretivas‬‭antecipadas‬‭ajudam‬‭a‬‭evitar‬
+‭tratamentos‬ ‭desnecessários‬ ‭e‬ ‭a‬‭reduzir‬‭o‬‭sofrimento,‬‭promovendo‬‭um‬‭final‬‭de‬‭vida‬
+‭mais digno e respeitoso.‬
+
+
+‭6.4 PAPEL DA ENFERMAGEM‬
+
+
+        ‭A‬‭enfermagem‬‭exerce‬‭um‬‭papel‬‭essencial‬‭na‬‭efetivação‬‭do‬‭Testamento‬‭Vital.‬
+‭O‬ ‭profissional‬ ‭deve‬ ‭acolher‬ ‭o‬ ‭paciente‬ ‭e‬ ‭sua‬ ‭família,‬ ‭registrar‬ ‭informações‬
+‭importantes‬‭no‬‭prontuário‬‭e‬‭zelar‬‭para‬‭que‬‭as‬‭vontades‬‭expressas‬‭sejam‬‭cumpridas‬
+‭(COFEN, 2020).‬
+        ‭A‬ ‭presença‬ ‭de‬ ‭um‬ ‭profissional‬ ‭de‬ ‭saúde‬ ‭especificamente‬ ‭designado‬ ‭para‬
+‭acompanhar‬ ‭o‬ ‭cumprimento‬ ‭das‬ ‭diretivas‬ ‭é‬ ‭fundamental.‬ ‭Esse‬ ‭profissional‬ ‭atua‬
+‭como‬ ‭mediador‬ ‭entre‬ ‭o‬ ‭paciente,‬ ‭a‬ ‭família‬ ‭e‬ ‭a‬ ‭equipe‬‭multiprofissional,‬‭garantindo‬
+‭que‬ ‭o‬ ‭documento‬ ‭seja‬ ‭compreendido‬ ‭e‬ ‭respeitado,‬ ‭além‬ ‭de‬ ‭prevenir‬ ‭possíveis‬
+‭conflitos éticos ou familiares (DADALTO, 2017).‬
+
+
+‭6.5 ELABORAÇÃO E REGISTRO DO DOCUMENTO‬
+
+
+        ‭A‬ ‭redação‬ ‭do‬ ‭Testamento‬‭Vital‬‭deve‬‭ser‬‭feita‬‭de‬‭forma‬‭clara‬‭e‬‭objetiva,‬‭com‬
+‭linguagem‬ ‭acessível.‬ ‭Embora‬ ‭o‬ ‭reconhecimento‬ ‭de‬ ‭firma‬ ‭em‬ ‭cartório‬ ‭não‬ ‭seja‬
+‭obrigatório,‬ ‭essa‬ ‭prática‬ ‭confere‬ ‭maior‬ ‭validade‬ ‭e‬ ‭segurança.‬ ‭É‬ ‭importante‬ ‭que‬
+‭cópias‬ ‭sejam‬ ‭disponibilizadas‬ ‭ao‬ ‭médico‬ ‭responsável,‬ ‭à‬ ‭família‬ ‭e‬ ‭à‬ ‭instituição‬ ‭de‬
+‭saúde, para que fiquem arquivadas no prontuário (MANO, 2021).‬
+        ‭Atualmente,‬ ‭o‬ ‭uso‬ ‭de‬ ‭plataformas‬ ‭digitais‬ ‭vem‬ ‭se‬ ‭mostrando‬ ‭um‬ ‭meio‬
+‭eficiente‬ ‭para‬ ‭registrar‬‭e‬‭armazenar‬‭diretivas‬‭de‬‭vontade,‬‭permitindo‬‭acesso‬‭rápido‬
+‭e‬ ‭seguro‬ ‭aos‬‭profissionais‬‭de‬‭saúde,‬‭sempre‬‭em‬‭conformidade‬‭com‬‭a‬‭Lei‬‭Geral‬‭de‬
+‭Proteção de Dados (LGPD) (DADALTO, 2017).‬
+
+
+‭6.6 APLICABILIDADE NA ASSISTÊNCIA DE SAÚDE‬
+
+
+        ‭Na‬ ‭prática‬ ‭assistencial,‬ ‭o‬ ‭Testamento‬ ‭Vital‬ ‭é‬ ‭um‬ ‭recurso‬ ‭que‬ ‭guia‬ ‭a‬‭equipe‬
+‭em‬ ‭decisões‬ ‭clínicas‬ ‭complexas,‬ ‭reduz‬ ‭o‬ ‭risco‬ ‭de‬ ‭procedimentos‬ ‭invasivos‬
+‭desnecessários‬ ‭e‬ ‭favorece‬ ‭o‬ ‭cuidado‬ ‭centrado‬ ‭na‬ ‭pessoa.‬ ‭Sua‬ ‭aplicação‬ ‭é‬
+‭especialmente‬ ‭importante‬ ‭em‬ ‭cuidados‬ ‭paliativos,‬ ‭unidades‬ ‭de‬ ‭terapia‬ ‭intensiva‬ ‭e‬
+‭situações de terminalidade.‬
+        ‭Além‬‭de‬‭promover‬‭a‬‭humanização‬‭do‬‭cuidado,‬‭o‬‭documento‬‭contribui‬‭para‬‭a‬
+‭segurança‬ ‭do‬ ‭paciente,‬ ‭pois‬ ‭direciona‬ ‭as‬ ‭condutas‬ ‭médicas‬ ‭de‬ ‭acordo‬ ‭com‬ ‭as‬
+‭vontades‬ ‭previamente‬ ‭declaradas.‬ ‭A‬ ‭integração‬ ‭dessas‬ ‭diretivas‬ ‭aos‬ ‭sistemas‬
+‭hospitalares‬ ‭e‬ ‭aos‬ ‭prontuários‬ ‭eletrônicos‬ ‭permite‬ ‭maior‬ ‭eficiência‬ ‭e‬‭transparência‬
+‭nas decisões clínicas (MERGULHÃO, 2024).‬
+
+
+‭6.7 DIFICULDADES DE APLICAÇÃO E ENTRAVES‬
+
+
+        ‭Mesmo‬ ‭com‬ ‭sua‬ ‭relevância,‬ ‭o‬ ‭Testamento‬ ‭Vital‬ ‭enfrenta‬ ‭barreiras‬ ‭culturais,‬
+‭éticas e institucionais que dificultam sua aplicação‬
+        ‭.‬
+‭6.7.1 Falta de Legislação Específica‬
+
+
+        ‭A‬ ‭inexistência‬ ‭de‬ ‭uma‬ ‭lei‬‭federal‬‭que‬‭regulamente‬‭o‬‭Testamento‬‭Vital‬‭causa‬
+‭insegurança‬ ‭jurídica‬ ‭entre‬ ‭os‬ ‭profissionais,‬ ‭que‬ ‭muitas‬ ‭vezes‬ ‭não‬ ‭sabem‬ ‭como‬
+‭proceder diante das diretivas (MANO, 2021).‬
+
+
+‭6.7.2 Barreiras Culturais e Religiosas‬
+
+
+        ‭Na‬ ‭sociedade‬ ‭brasileira,‬ ‭ainda‬ ‭existe‬ ‭resistência‬ ‭em‬ ‭discutir‬ ‭a‬ ‭morte‬ ‭e‬ ‭a‬
+‭finitude.‬ ‭Valores‬ ‭religiosos‬ ‭e‬ ‭crenças‬ ‭familiares‬ ‭frequentemente‬ ‭influenciam‬ ‭as‬
+‭decisões‬ ‭médicas,‬ ‭gerando‬ ‭conflitos‬ ‭com‬ ‭a‬ ‭vontade‬ ‭expressa‬ ‭pelo‬ ‭paciente‬
+‭(MERGULHÃO, 2024).‬
+
+
+‭6.7.3 Falta de Capacitação Profissional‬
+
+
+        ‭Grande‬ ‭parte‬ ‭dos‬ ‭profissionais‬ ‭não‬ ‭receberam‬ ‭formação‬ ‭sobre‬ ‭diretivas‬
+‭antecipadas‬ ‭durante‬ ‭a‬ ‭graduação‬ ‭ou‬ ‭capacitações‬ ‭institucionais,‬ ‭o‬ ‭que‬ ‭limita‬ ‭a‬
+‭abordagem ética e empática do tema (CHEHUEN, 2022).‬
+‭6.7.4 Falhas de Comunicação e Resistência Institucional‬
+
+
+        ‭Em‬ ‭muitos‬ ‭hospitais,‬ ‭o‬ ‭Testamento‬ ‭Vital‬ ‭ainda‬ ‭não‬ ‭é‬ ‭incorporado‬ ‭aos‬
+‭prontuários‬‭eletrônicos,‬‭e‬‭faltam‬‭protocolos‬‭claros‬‭sobre‬‭sua‬‭aplicação.‬‭Além‬‭disso,‬
+‭familiares‬‭podem‬‭se‬‭opor‬‭às‬‭decisões‬‭registradas,‬‭o‬‭que‬‭exige‬‭preparo‬‭emocional‬‭e‬
+‭técnico da equipe (VIEIRA BOMTEMPO, 2020).‬
+
+
+‭6.7.5 Entraves Tecnológicos e Éticos‬
+
+
+        ‭Apesar‬ ‭de‬ ‭existirem‬ ‭soluções‬ ‭digitais‬ ‭para‬ ‭registrar‬ ‭as‬ ‭diretivas,‬ ‭ainda‬ ‭há‬
+‭pouca‬ ‭integração‬ ‭entre‬ ‭os‬ ‭sistemas‬ ‭hospitalares‬ ‭e‬ ‭as‬ ‭plataformas‬ ‭online,‬ ‭além‬ ‭da‬
+‭preocupação com a proteção de dados sensíveis (DADALTO, 2017).‬
+
+
+‭6.8 ESTATUTO DOS DIREITOS DO PACIENTE‬
+
+
+        ‭O‬ ‭Estatuto‬ ‭dos‬ ‭Direitos‬ ‭do‬ ‭Paciente‬ ‭representa‬ ‭um‬ ‭avanço‬ ‭significativo‬ ‭na‬
+‭consolidação‬ ‭de‬ ‭direitos‬ ‭fundamentais‬ ‭no‬ ‭âmbito‬‭da‬‭assistência‬‭à‬‭saúde‬‭no‬‭Brasil.‬
+‭Instituído‬ ‭em‬ ‭2026,‬ ‭no‬ ‭contexto‬ ‭de‬ ‭fortalecimento‬‭das‬‭políticas‬‭públicas‬‭voltadas‬‭à‬
+‭humanização‬ ‭do‬ ‭cuidado‬ ‭e‬ ‭à‬ ‭autonomia‬ ‭do‬ ‭paciente,‬ ‭o‬ ‭Estatuto‬ ‭surge‬ ‭como‬
+‭resposta‬ ‭à‬ ‭necessidade‬ ‭de‬ ‭sistematizar‬ ‭e‬ ‭garantir‬ ‭direitos‬ ‭que,‬ ‭até‬ ‭então,‬
+‭encontravam-se‬‭dispersos‬‭em‬‭diferentes‬‭normativas,‬‭resoluções‬‭e‬‭princípios‬‭éticos.‬
+‭Sua‬ ‭criação‬ ‭foi‬ ‭pautada‬ ‭em‬ ‭diretrizes‬ ‭constitucionais,‬ ‭especialmente‬ ‭aquelas‬
+‭relacionadas‬ ‭à‬ ‭dignidade‬ ‭da‬ ‭pessoa‬ ‭humana‬ ‭e‬ ‭ao‬ ‭direito‬ ‭à‬ ‭saúde,‬ ‭conforme‬
+‭estabelecido‬ ‭na‬ ‭Constituição‬ ‭Federal‬ ‭de‬ ‭1988,‬ ‭além‬ ‭de‬ ‭dialogar‬ ‭com‬ ‭princípios‬
+‭bioéticos‬ ‭amplamente‬ ‭reconhecidos,‬ ‭como‬ ‭autonomia,‬ ‭beneficência,‬ ‭não‬
+‭maleficência e justiça.‬
+        ‭A‬‭finalidade‬‭central‬‭do‬‭Estatuto‬‭é‬‭assegurar‬‭que‬‭o‬‭paciente‬‭seja‬‭reconhecido‬
+‭como‬ ‭sujeito‬ ‭ativo‬ ‭no‬ ‭processo‬ ‭de‬ ‭cuidado,‬ ‭com‬ ‭direito‬ ‭à‬ ‭informação‬ ‭clara,‬ ‭ao‬
+‭consentimento‬ ‭livre‬ ‭e‬ ‭esclarecido,‬ ‭à‬ ‭privacidade,‬ ‭à‬ ‭confidencialidade‬ ‭e‬ ‭à‬
+‭participação‬ ‭nas‬ ‭decisões‬ ‭relacionadas‬ ‭ao‬ ‭seu‬ ‭tratamento.‬ ‭Nesse‬ ‭sentido,‬ ‭o‬
+‭documento‬ ‭estabelece‬ ‭parâmetros‬ ‭para‬ ‭uma‬ ‭prática‬ ‭assistencial‬ ‭mais‬ ‭ética,‬
+‭transparente‬‭e‬‭centrada‬‭na‬‭pessoa,‬‭contribuindo‬‭para‬‭a‬‭qualificação‬‭dos‬‭serviços‬‭de‬
+‭saúde‬ ‭e‬ ‭para‬ ‭a‬ ‭redução‬ ‭de‬ ‭práticas‬ ‭paternalistas‬ ‭ainda‬ ‭presentes‬ ‭em‬ ‭alguns‬
+‭contextos assistenciais.‬
+        ‭No‬‭que‬‭se‬‭refere‬‭às‬‭Diretivas‬‭Antecipadas‬‭de‬‭Vontade‬‭(DAV)‬‭e‬‭ao‬‭testamento‬
+‭vital,‬ ‭o‬ ‭Estatuto‬ ‭reforça‬ ‭e‬ ‭legitima‬ ‭esses‬ ‭instrumentos‬ ‭como‬ ‭expressões‬‭concretas‬
+‭do‬ ‭princípio‬ ‭da‬ ‭autonomia.‬ ‭As‬ ‭DAV‬ ‭consistem‬ ‭em‬ ‭manifestações‬ ‭prévias‬ ‭do‬
+‭paciente‬ ‭acerca‬ ‭dos‬ ‭cuidados‬ ‭e‬ ‭tratamentos‬ ‭que‬ ‭deseja‬ ‭ou‬ ‭não‬ ‭receber‬ ‭em‬
+‭situações‬ ‭futuras‬ ‭nas‬ ‭quais‬ ‭esteja‬ ‭incapaz‬ ‭de‬ ‭expressar‬ ‭sua‬ ‭vontade.‬ ‭Já‬ ‭o‬
+‭testamento‬ ‭vital‬ ‭constitui‬ ‭uma‬ ‭forma‬ ‭específica‬ ‭dessas‬ ‭diretivas,‬ ‭formalizada‬ ‭em‬
+‭documento,‬ ‭no‬ ‭qual‬ ‭o‬ ‭indivíduo‬ ‭registra‬ ‭suas‬ ‭preferências‬ ‭quanto‬ ‭a‬ ‭intervenções‬
+‭médicas, especialmente em contextos de terminalidade da vida.‬
+        ‭A‬ ‭relevância‬ ‭do‬ ‭Estatuto,‬ ‭nesse‬ ‭aspecto,‬ ‭reside‬ ‭em‬ ‭conferir‬ ‭maior‬ ‭respaldo‬
+‭jurídico‬ ‭e‬ ‭institucional‬ ‭às‬ ‭DAV,‬ ‭integrando-as‬ ‭ao‬ ‭conjunto‬‭de‬‭direitos‬‭do‬‭paciente‬‭e‬
+‭incentivando‬ ‭sua‬ ‭consideração‬ ‭no‬ ‭planejamento‬ ‭terapêutico.‬ ‭Embora‬ ‭o‬ ‭tema‬ ‭já‬
+‭fosse‬ ‭abordado‬ ‭anteriormente‬ ‭pela‬ ‭Conselho‬ ‭Federal‬ ‭de‬ ‭Medicina‬ ‭por‬ ‭meio‬ ‭da‬
+‭Resolução‬ ‭nº‬ ‭1.995/2012,‬ ‭que‬‭orienta‬‭os‬‭profissionais‬‭sobre‬‭o‬‭respeito‬‭às‬‭diretivas‬
+‭antecipadas,‬ ‭a‬ ‭inclusão‬ ‭desse‬ ‭direito‬ ‭em‬ ‭um‬ ‭Estatuto‬ ‭de‬ ‭abrangência‬ ‭nacional‬
+‭amplia‬ ‭sua‬ ‭visibilidade,‬ ‭fortalece‬ ‭sua‬ ‭aplicabilidade‬ ‭e‬ ‭contribui‬ ‭para‬ ‭a‬ ‭segurança‬
+‭jurídica tanto dos pacientes quanto dos profissionais de saúde.‬
+        ‭Além‬‭disso,‬‭o‬‭Estatuto‬‭promove‬‭um‬‭avanço‬‭importante‬‭ao‬‭estimular‬‭o‬‭diálogo‬
+‭entre‬ ‭pacientes,‬‭familiares‬‭e‬‭equipes‬‭de‬‭saúde,‬‭favorecendo‬‭a‬‭tomada‬‭de‬‭decisões‬
+‭compartilhadas‬ ‭e‬ ‭respeitando‬ ‭valores,‬ ‭crenças‬ ‭e‬ ‭preferências‬ ‭individuais.‬ ‭Esse‬
+‭aspecto‬‭é‬‭particularmente‬‭relevante‬‭na‬‭prática‬‭da‬‭enfermagem,‬‭uma‬‭vez‬‭que‬‭esses‬
+‭profissionais‬ ‭atuam‬ ‭diretamente‬ ‭no‬ ‭cuidado‬ ‭contínuo‬ ‭e‬ ‭na‬ ‭mediação‬ ‭da‬
+‭comunicação‬ ‭entre‬ ‭paciente‬ ‭e‬ ‭equipe‬ ‭multiprofissional.‬‭Assim,‬‭o‬‭conhecimento‬‭e‬‭a‬
+‭aplicação‬ ‭das‬ ‭DAV‬ ‭tornam-se‬ ‭ferramentas‬ ‭essenciais‬ ‭para‬ ‭garantir‬ ‭um‬ ‭cuidado‬
+‭ético, humanizado e alinhado aos desejos do paciente.‬
+        ‭Em‬ ‭síntese,‬ ‭o‬ ‭Estatuto‬ ‭dos‬ ‭Direitos‬ ‭do‬ ‭Paciente‬ ‭consolida‬ ‭um‬ ‭marco‬
+‭normativo‬ ‭importante‬ ‭no‬ ‭cenário‬ ‭brasileiro,‬ ‭ao‬ ‭integrar‬ ‭direitos‬ ‭já‬‭reconhecidos‬‭em‬
+‭diferentes‬ ‭esferas‬ ‭e‬ ‭ao‬ ‭fortalecer‬ ‭a‬ ‭autonomia‬ ‭do‬ ‭indivíduo‬ ‭no‬ ‭cuidado‬‭em‬‭saúde.‬
+‭Sua‬ ‭articulação‬ ‭com‬ ‭as‬ ‭Diretivas‬ ‭Antecipadas‬ ‭de‬ ‭Vontade‬ ‭e‬ ‭o‬ ‭testamento‬ ‭vital‬
+‭evidencia‬ ‭um‬ ‭avanço‬ ‭na‬ ‭valorização‬ ‭da‬ ‭dignidade‬ ‭humana,‬ ‭especialmente‬ ‭em‬
+‭situações‬ ‭de‬ ‭vulnerabilidade,‬ ‭contribuindo‬ ‭para‬ ‭práticas‬ ‭assistenciais‬ ‭mais‬
+‭respeitosas, seguras e centradas no paciente .‬
+‭7 PASSO A PASSO DO SITE TESTAMENTO VITAL DIGITAL - ESSÊNCIA VITAL‬
+
+‭7.1 CADASTRO E SEGURANÇA‬
+
+
+        ‭Login / Senha / Biometria :‬
+        ‭Autenticação‬ ‭segura‬ ‭com‬ ‭senha‬ ‭ou‬ ‭reconhecimento‬ ‭biométrico‬ ‭(impressão‬
+‭digital/face).‬
+        ‭Opção‬ ‭de‬ ‭login‬ ‭emergencial‬ ‭para‬ ‭familiares‬ ‭ou‬ ‭profissionais‬ ‭de‬ ‭saúde,‬ ‭com‬
+‭autorização prévia.‬
+        ‭Recuperação de conta:‬
+        ‭Via‬ ‭email‬ ‭ou‬ ‭código‬ ‭SMS,‬ ‭garantindo‬ ‭que‬‭sempre‬‭seja‬‭possível‬‭acessar‬‭em‬
+‭emergência.‬
+
+
+‭7.2 PERFIL PESSOAL‬
+
+
+‭Informações pessoais:‬
+        ‭Nome,‬ ‭data‬ ‭de‬ ‭nascimento,‬ ‭contatos‬ ‭de‬ ‭emergência,‬ ‭documentos‬ ‭pessoais‬
+‭(CPF, RG), nome da mãe e pai e endereço residencial.‬
+
+
+‭7.3 FUNCIONALIDADES DE RELATÓRIOS E DADOS‬
+
+
+‭Compartilhamento seguro das Diretivas Antecipadas de Vontade:‬
+        ‭Acesso‬ ‭rápido‬ ‭para‬ ‭equipe‬ ‭multidisciplinar‬ ‭das‬ ‭unidades‬ ‭de‬ ‭saúde‬ ‭ou‬
+‭hospitais via QR code, link temporário ou e-mail seguro.‬
+
+
+‭7.4 FUNCIONALIDADES EXTRAS‬
+
+
+        ‭Acesso a informações da DAV mesmo sem internet.‬
+        ‭Finalidades de falar (sobre) o app para que fins ele tens:‬
+‭8 CONSIDERAÇÕES FINAIS‬
+
+        ‭O‬ ‭Testamento‬ ‭Vital‬ ‭representa‬ ‭um‬ ‭avanço‬ ‭significativo‬ ‭na‬ ‭promoção‬ ‭da‬
+‭autonomia‬‭do‬‭paciente‬‭e‬‭na‬‭humanização‬‭do‬‭cuidado‬‭em‬‭saúde.‬‭Ele‬‭assegura‬‭que‬‭o‬
+‭paciente‬ ‭tenha‬ ‭voz‬‭ativa‬‭nas‬‭decisões‬‭sobre‬‭seu‬‭tratamento‬‭e‬‭garante‬‭à‬‭equipe‬‭de‬
+‭saúde respaldo ético para agir conforme essas determinações.‬
+        ‭Contudo,‬ ‭para‬ ‭que‬ ‭sua‬ ‭aplicação‬ ‭seja‬ ‭efetiva,‬ ‭é‬ ‭essencial‬ ‭investir‬ ‭em‬
+‭educação‬ ‭bioética,‬ ‭formação‬ ‭continuada‬ ‭dos‬ ‭profissionais,‬ ‭criação‬ ‭de‬ ‭políticas‬
+‭públicas‬ ‭específicas‬ ‭e‬ ‭adoção‬ ‭de‬ ‭tecnologias‬ ‭seguras‬ ‭para‬ ‭o‬ ‭registro‬‭e‬‭acesso‬‭às‬
+‭diretivas.‬ ‭A‬ ‭atuação‬ ‭de‬ ‭um‬ ‭profissional‬ ‭de‬ ‭saúde‬ ‭designado‬ ‭para‬ ‭acompanhar‬ ‭a‬
+‭execução‬ ‭das‬ ‭vontades‬ ‭expressas‬ ‭é‬ ‭uma‬ ‭estratégia‬ ‭eficaz‬ ‭para‬ ‭garantir‬ ‭o‬
+‭cumprimento‬ ‭ético‬ ‭e‬ ‭humanizado‬ ‭dessas‬ ‭decisões‬ ‭(COFEN,‬ ‭2020;‬ ‭DADALTO,‬
+‭2017).‬
+‭9 REFERÊNCIAS BIBLIOGRÁFICAS‬
+
+
+‭BEAUCHAMP, T. L.; CHILDRESS, J. F.‬‭Princípios de ética‬‭biomédica‬‭. 7. ed. São‬
+‭Paulo: Loyola, 2013. BEAUCHAMP, T. L.; CHILDRESS, J. F.‬‭Principles of biomedical‬
+‭ethics‬‭. 7. ed. New York: Oxford University Press,‬‭2013.‬
+
+
+‭BERTACHI, D. R. et al. Diretivas antecipadas de vontade: desafios éticos na prática‬
+‭profissional.‬‭Revista Bioética‬‭, Brasília, v. 28, n.‬‭2, p. 345–354, 2020.‬
+
+
+‭BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados‬
+‭Pessoais (LGPD).‬‭Diário Oficial da União‬‭, Brasília,‬‭DF, 15 ago. 2018. Disponível em:‬
+‭https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709.htm‬‭.‬‭Acesso‬
+‭em: 3 nov. 2025.‬
+
+
+‭CARVALHO, M. R.; ZOBOLI, E. L. C. P. Diretivas antecipadas de vontade e‬
+‭autonomia do paciente.‬‭Revista Bioética‬‭, Brasília,‬‭v. 26, n. 1, p. 123–130, 2018.‬
+
+
+‭CHEHUEN, A. Diretivas antecipadas de vontade: autonomia e ética nos cuidados‬
+‭em saúde.‬‭Revista Bioética‬‭, Brasília, v. 30, n. 1,‬‭p. 89–98, 2022.‬
+
+
+‭COFEN – Conselho Federal de Enfermagem. Resolução nº 564/2017. Dispõe sobre‬
+‭as diretivas antecipadas de vontade no âmbito da enfermagem. Brasília, 2017.‬
+‭Disponível em:‬‭https://www.cofen.gov.br/resolucao-cofen-564-2017_59145.html‬‭.‬
+‭Acesso em: 3 nov. 2025.‬
+
+
+‭CONSELHO FEDERAL DE MEDICINA. Resolução nº 1.995/2012. Dispõe sobre as‬
+‭diretivas antecipadas de vontade dos pacientes. Brasília, 2012. Disponível em:‬
+‭https://portal.cfm.org.br/index.php?option=com_content&view=article&id=26110‬‭.‬
+‭Acesso em: 3 nov. 2025.‬
+
+
+‭COSTA, A. P.; LIMA, M. S. Plataformas digitais e testamento vital: inovação e‬
+‭acesso à informação.‬‭Revista Saúde & Ética‬‭, São Paulo,‬‭v. 10, n. 2, p. 45–52, 2021.‬
+‭MARTINS, A. P. et al. O testamento vital e a autonomia do paciente: revisão‬
+‭integrativa.‬‭Revista Brasileira de Enfermagem‬‭, Brasília, v. 76, n. 1, p. e20230012,‬
+‭2023.‬
+
+
+‭MERGULHÃO, F. L. Diretivas antecipadas e autonomia: desafios éticos e jurídicos‬
+‭na prática hospitalar. São Paulo: Cortez, 2024.‬
+
+
+‭OLIVEIRA, M. C.; FORTES, P. A. Família, autonomia e decisões no fim da vida.‬
+‭Revista Bioética‬‭, Brasília, v. 28, n. 3, p. 456–464,‬‭2020.‬
+
+
+‭PESSINI, L.‬‭Bioética, cuidado e humanização: fundamentos‬‭e desafios‬‭. São Paulo:‬
+‭Loyola, 2017.‬
+
+
+‭PESSINI, L.‬‭Distanásia: até quando prolongar a vida?‬‭São Paulo: Loyola, 2017.‬
+‭RIBEIRO, A. L. et al. Percepção da população sobre testamento vital.‬‭Revista‬
+‭Enfermagem Atual‬‭, São Paulo, v. 94, n. 1, p. 22–29,‬‭2022.‬
+
+
+‭SANTOS, L. A. et al. Conhecimento de profissionais de saúde sobre diretivas‬
+‭antecipadas de vontade.‬‭Revista Bioética‬‭, Brasília,‬‭v. 29, n. 1, p. 101–110, 2021.‬
+
+
+‭SILVA, J. M.; ZOBOLI, E. L. C. P. Formação ética e diretivas antecipadas: desafios‬
+‭para a prática profissional.‬‭Revista Latino-Americana‬‭de Enfermagem‬‭, Ribeirão‬
+‭Preto, v. 27, p. e3184, 2019.‬
+

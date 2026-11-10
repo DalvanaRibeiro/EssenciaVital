@@ -1,0 +1,414 @@
+7.1 Cadastro e Segurança
+
+   •   Login e senha: acesso seguro ao aplicativo.
+
+   •   Biometria: reconhecimento facial ou impressão digital.
+
+   •   Login emergencial: acesso autorizado para familiares ou profissionais
+       de saúde.
+
+   •   Recuperação de conta: recuperação por e-mail ou código SMS.
+
+7.2 Perfil Pessoal
+
+   •   Nome completo e data de nascimento.
+
+   •   CPF e RG.
+
+   •   Nome da mãe e do pai.
+
+   •   Endereço residencial.
+
+   •   Contatos de emergência.
+
+7.3 Relatórios e Compartilhamento de Dados
+
+   •   Compartilhamento seguro das Diretivas Antecipadas de Vontade (DAV).
+
+   •   Acesso rápido para equipes multidisciplinares e hospitais.
+
+   •   Compartilhamento por QR Code, link temporário ou e-mail seguro.
+
+   •   Facilitar o acesso às decisões e preferências do paciente.
+
+7.4 Funcionalidades Extras
+
+   •   Acesso às informações da DAV mesmo sem internet.
+
+   •   Consulta rápida às preferências do paciente.
+
+   •   Maior praticidade em situações de emergência.
+
+   •   Proteção e confidencialidade das informações pessoais.
+
+Finalidade do aplicativo
+
+   •   Promover a autonomia e a dignidade do paciente.
+
+   •   Registrar suas vontades e preferências sobre os cuidados de saúde.
+
+   •   Facilitar o acesso às Diretivas Antecipadas de Vontade.
+
+   •   Orientar os profissionais de saúde sobre as decisões previamente
+       registradas.
+   •   Humanizar o cuidado, respeitando os desejos do paciente, inclusive em
+       situações nas quais ele não consiga se comunicar.
+
+
+
+
+ENTUBAÇÃO:
+
+1. Preparação do paciente e da equipe
+
+O médico avalia rapidamente o estado do paciente e separa todos os
+equipamentos necessários. Isso inclui o tubo que será colocado na traqueia (via
+por onde o ar chega aos pulmões), o aparelho para ajudar na respiração e os
+medicamentos que vão deixar o paciente confortável, sem dor e sem ansiedade
+durante o procedimento.
+
+
+
+2. Sedação e relaxamento
+
+Antes da intubação, o paciente recebe medicamentos para dormir (sedativos) e
+para relaxar os músculos. Com isso, ele não sente dor, não fica consciente do
+procedimento e não se mexe, o que torna a intubação mais segura.
+
+
+
+3. Posicionamento do paciente
+
+O paciente é colocado deitado de costas, com a cabeça e o pescoço em uma
+posição que ajude a “alinhar” as vias respiratórias. Essa posição facilita a
+visualização da garganta e a passagem do tubo até a traqueia.
+
+
+4. Uso do laringoscópio
+O médico utiliza um instrumento chamado laringoscópio, que é uma espécie de
+lâmina com uma luz na ponta. Ele afasta a língua e ilumina a garganta, permitindo
+que o médico veja as cordas vocais, que ficam na entrada da traqueia.
+
+5. Inserção do tubo
+
+Com as cordas vocais visíveis, o médico introduz cuidadosamente o tubo pela
+boca do paciente até a traqueia. Em situações específicas, o tubo pode ser
+passado pelo nariz. Dessa forma, o ar consegue chegar aos pulmões de forma
+adequada e segura.
+
+
+
+6. Fixação do tubo
+
+Depois que o tubo está na posição correta, ele é fixado no rosto do paciente com
+fitas ou dispositivos específicos, para não se deslocar. O médico então confirma
+que o tubo está bem colocado, ouvindo os sons da respiração, observando o
+movimento do tórax e usando aparelhos que medem a presença de gás carbônico
+no ar expirado.
+
+
+
+7. Ventilação do paciente
+
+Com o tubo já fixado, o paciente passa a ser ventilado artificialmente, seja com
+um respirador manual (balão) ou com um aparelho de ventilação mecânica. O
+médico ajusta o equipamento para garantir que o paciente receba a quantidade
+adequada de oxigênio.
+
+
+
+8. Monitoramento contínuo
+
+Após a intubação, o paciente é monitorado de forma contínua. São
+acompanhados sinais vitais como frequência cardíaca, pressão arterial,
+oxigenação do sangue e a posição do tubo, para garantir que ele permaneça no
+lugar certo e que a respiração esteja adequada.
+SONDA NASO GÁSTRICA:
+
+1. Preparação
+
+O paciente é informado sobre o que vai acontecer e pode tirar dúvidas. O
+profissional escolhe o tamanho adequado da sonda, que é um tubo fino e flexível,
+e a prepara para o uso. O paciente geralmente é orientado a ficar sentado ou
+semissentado, com a cabeça levemente inclinada para frente, o que facilita a
+passagem da sonda.
+
+
+
+2. Inserção da sonda
+
+A sonda é lubrificada para diminuir o desconforto e facilitar a passagem. Em
+seguida, ela é introduzida cuidadosamente por uma das narinas. A sonda passa
+pela parte de trás do nariz, pela garganta, desce pelo esôfago e segue até o
+estômago.
+
+
+
+3. Verificação da posição
+
+Após a inserção, o profissional precisa confirmar se a sonda chegou ao estômago
+e não foi para o pulmão. Isso pode ser feito aspirando um pouco do conteúdo
+gástrico (o “suco” do estômago) e avaliando suas características ou, quando
+necessário, por meio de um exame de raio-X, que mostra exatamente onde a
+sonda está.
+4. Fixação
+
+Depois de confirmado que a sonda está na posição correta, ela é fixada no nariz
+ou na face com fita adesiva ou com dispositivos próprios. Essa fixação evita que a
+sonda se mova ou saia do lugar.
+
+
+
+5. Uso da sonda
+
+A sonda pode ser usada para oferecer alimentação líquida, administrar
+medicamentos ou retirar líquidos e secreções do estômago, conforme a
+necessidade do paciente. Ela é especialmente útil para pessoas que não
+conseguem se alimentar ou tomar remédios pela boca de forma segura.
+
+
+
+6. Resumo
+
+A passagem da sonda nasogástrica é um procedimento relativamente rápido,
+realizado por profissional treinado, e tem como objetivo facilitar a alimentação e o
+cuidado médico em pacientes que não podem usar a via oral.
+
+
+
+
+BOLSA DE COLOSTOMIA:
+1. Preparação
+
+O paciente é informado sobre o procedimento e pode esclarecer dúvidas. O local
+do estoma (a abertura na barriga) é escolhido pelo cirurgião em uma região que
+facilite a higiene, o uso da bolsa e o conforto do paciente no dia a dia.
+
+
+
+2. Cirurgia
+
+2.1. Anestesia
+O paciente recebe anestesia, que pode ser geral (dorme durante a cirurgia) ou
+outro tipo adequado ao caso, para que não sinta dor nem desconforto durante o
+procedimento.
+
+2.2. Criação do estoma
+O cirurgião faz uma incisão (corte) na parede abdominal, traz uma parte do
+intestino grosso (cólon) até a superfície da pele e confecciona a abertura chamada
+estoma, por onde as fezes vão sair.
+
+2.3. Fixação do estoma
+O estoma é suturado (costurado) à pele e fixado à parede abdominal para que
+fique estável e não se mova.
+
+
+
+3. Colocação da bolsa de colostomia
+
+Após a criação do estoma, é escolhida a bolsa mais adequada (fechada ou
+drenável), de acordo com o tipo de estoma e as necessidades do paciente. A bolsa
+é fixada ao redor do estoma com uma placa ou base adesiva específica, que
+protege a pele e coleta as fezes de forma segura.
+
+
+
+4. Cuidados pós-operatórios
+
+4.1. Higiene
+A pele ao redor do estoma deve ser limpa com água morna e pano ou gaze macios,
+sem produtos irritantes, para evitar lesões e infecções.
+
+
+
+4.2. Troca da bolsa
+A bolsa e a placa adesiva devem ser trocadas conforme a orientação da equipe de
+saúde, geralmente a cada 1 a 3 dias ou antes, se houver vazamentos, desconforto
+ou descolamento.
+4.3. Sinais de complicação
+O paciente e a equipe devem observar sinais como vermelhidão intensa, dor forte,
+sangramento, saída de pus, mudança de cor do estoma (muito escuro ou muito
+pálido) ou mau cheiro, que podem indicar infecção ou outros problemas e exigem
+avaliação médica.
+
+
+
+5. Adaptação
+
+O paciente recebe orientações para aprender a cuidar do estoma, trocar a bolsa e
+proteger a pele ao redor. Em muitos casos, é necessário ajustar a alimentação (por
+exemplo, observar alimentos que aumentam gases ou alteram a consistência das
+fezes) e pode ser oferecido apoio psicológico para ajudar o paciente a lidar com as
+mudanças na imagem corporal e na rotina.
+
+
+
+6. Resumo
+
+A colostomia é uma cirurgia que cria uma abertura na barriga (estoma) para a
+saída das fezes. Uma bolsa de colostomia é fixada ao redor dessa abertura para
+coletar as fezes de forma segura e higiênica. Com treinamento e
+acompanhamento da equipe de saúde, o paciente aprende a cuidar do estoma, da
+bolsa e a adaptar sua vida diária ao novo modo de eliminação intestinal.
+HEMODIÁLISE:
+
+1. Acesso vascular
+
+O primeiro passo é garantir um “caminho” seguro para o sangue sair e voltar ao
+corpo.
+Principais tipos de acesso:
+
+   •   Fístula arteriovenosa (AV): ligação direta entre uma artéria e uma veia,
+       geralmente no braço. É o tipo de acesso mais usado para hemodiálise a
+       longo prazo, pois dura mais e tem menos risco de infecção.
+
+   •   Enxerto (graft): um tubo sintético é colocado entre uma artéria e uma veia,
+       quando a fístula não é possível (por exemplo, veias muito finas).
+
+   •   Cateter venoso central (CVC): um tubo flexível colocado em uma veia
+       calibrosa, geralmente no pescoço, tórax ou virilha. É indicado, em geral,
+       para uso temporário ou de urgência.
+
+
+
+2. Conexão à máquina de hemodiálise
+
+Depois que o acesso vascular está pronto, o paciente é conectado à máquina de
+hemodiálise. O sangue sai do corpo por meio desse acesso, entra em um conjunto
+de tubos e segue até a máquina, onde passará por um filtro especial.
+3. Filtração do sangue
+
+Dentro da máquina, o sangue passa por um filtro
+chamado dialisador ou membrana dialítica, que funciona como um “rim artificial”.
+Nesse filtro ocorrem dois processos principais:
+
+   •   Difusão: substâncias em excesso no sangue (como ureia e outras toxinas)
+       passam para o dialisado, que é uma solução especial que ajuda na limpeza
+       do sangue.
+
+   •   Ultrafiltração: o excesso de líquidos é removido do sangue por meio de uma
+       diferença de pressão, fazendo com que a água em excesso passe para o
+       dialisado.
+
+Assim, o sangue sai do filtro com menos toxinas e com menos líquido, quando
+necessário.
+
+
+
+4. Retorno do sangue
+
+Após ser filtrado, o sangue “limpo” volta ao corpo pela outra via do mesmo acesso
+vascular (fístula, enxerto ou cateter). O circuito é fechado e contínuo: enquanto
+uma parte do sangue está indo para o filtro, outra parte está retornando ao
+paciente.
+
+
+
+5. Monitoramento durante o procedimento
+
+Durante toda a sessão de hemodiálise, o paciente é monitorado de perto.
+São avaliados:
+
+   •   Pressão arterial e frequência cardíaca: para detectar rapidamente quedas
+       de pressão, tonturas ou alterações circulatórias.
+
+   •   Fluxo sanguíneo na máquina: para garantir que o sangue circule
+       adequadamente pelo filtro.
+
+   •   Equilíbrio de líquidos e eletrólitos (como sódio e potássio): para evitar
+       desidratação, sobrecarga de líquidos ou alterações perigosas nos sais do
+       sangue.
+6. Finalização da sessão
+
+Uma sessão de hemodiálise costuma durar de 3 a 5 horas, realizada em geral 2 a 3
+vezes por semana, conforme orientação da equipe nefrológica.
+Ao final:
+
+   •   o paciente é desconectado da máquina;
+
+   •   o acesso vascular é limpo e protegido (no caso da fístula/enxerto, com
+       curativo; no caso do cateter, com fechamento adequado e curativo estéril).
+
+
+
+7. Cuidados pós-diálise
+
+Após a sessão, o paciente pode ser observado por algum tempo para verificar se
+houve efeitos colaterais, como:
+
+   •   queda de pressão (hipotensão);
+
+   •   cãibras musculares;
+
+   •   dor de cabeça, náuseas ou mal-estar.
+
+O paciente recebe orientações sobre hidratação, alimentação, uso de
+medicamentos e cuidados com o acesso vascular para manter o tratamento
+seguro e eficaz.
+PROCEDIMENTO CATETERISMO:
+
+
+
+1. Preparação do paciente
+
+O paciente deve ficar em jejum por cerca de 6 a 8 horas antes do exame, conforme
+orientação médica. Pouco antes do procedimento, costuma receber uma sedação
+leve para relaxar e é aplicada anestesia local no local do acesso (geralmente na
+virilha – artéria femoral – ou no punho – artéria radial), para evitar dor na punção.
+
+
+
+2. Acesso vascular
+
+O médico escolhe a artéria pela qual o cateter será introduzido, normalmente a
+artéria femoral (na virilha) ou radial (no punho).
+Primeiro, é inserida uma agulha na artéria; em seguida:
+
+   •   um fio-guia é passado por dentro da artéria, servindo de “trilho”;
+
+   •   sobre esse fio-guia, é introduzido um pequeno tubo (introdutor), por onde o
+       cateter será passado com segurança.
+3. Introdução do cateter
+
+O cateter, que é um tubo fino e flexível, é inserido através do introdutor e avançado
+até o coração e as artérias coronárias. Esse trajeto é acompanhado em tempo real
+por fluoroscopia, um tipo de raio-X contínuo, que permite ao médico ver o
+caminho do cateter dentro dos vasos.
+
+
+
+4. Diagnóstico ou tratamento
+
+   •   Diagnóstico: é injetado contraste iodado dentro das artérias coronárias. As
+       imagens obtidas mostram se existem estreitamentos ou obstruções nas
+       artérias que irrigam o coração.
+
+   •   Tratamento (quando indicado): se for encontrado um estreitamento
+       importante, o médico pode realizar, no mesmo procedimento:
+
+          o   angioplastia, que é a dilatação da artéria com um balão;
+
+          o   e/ou colocação de stent, que é uma pequena “mola” metálica que
+              mantém a artéria aberta, ajudando a restabelecer o fluxo de sangue.
+
+
+
+5. Finalização
+
+Ao término do exame ou tratamento, o cateter e o introdutor são retirados. O local
+de punção é então comprimido por alguns minutos ou fechado com dispositivos
+específicos para evitar sangramentos e formação de hematomas.
+O paciente é mantido em observação por algumas horas, com monitorização de
+sinais vitais e avaliação do local do acesso.
+
+
+
+6. Recuperação
+
+Após o período de observação, se estiver estável, o paciente pode receber alta no
+mesmo dia ou no dia seguinte, dependendo do caso clínico e do tipo de
+procedimento realizado. Ele recebe orientações sobre repouso (principalmente do
+membro utilizado para o acesso), cuidados com o curativo, sinais de alerta (como
+sangramento, inchaço ou dor intensa no local) e uso de medicamentos prescritos
+pelo cardiologista.
+
